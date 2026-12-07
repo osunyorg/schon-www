@@ -27,12 +27,28 @@ from = "/waiting-room/index.html"
 to = "/posts/2023-04-16-waiting-room/"
 
 [[redirects]]
+from = "/posts/2026-06-19-humbe/index.html"
+to = "/en/posts/2026-06-19-humbe/"
+
+[[redirects]]
+from = "/posts/2026-07-29-hannah-widmer/index.html"
+to = "/en/posts/2026-07-29-hannah-widmer/"
+
+[[redirects]]
 from = "/e-motion/index.html"
 to = "/posts/2023-10-31-e-motion/"
 
 [[redirects]]
+from = "/legal-terms/index.html"
+to = "/en/legal-terms/"
+
+[[redirects]]
 from = "/reboot-reset-restart/index.html"
 to = "/posts/2024-03-12-reboot-reset-restart/"
+
+[[redirects]]
+from = "/posts/2024-10-22-fluxus/index.html"
+to = "/en/posts/2024-10-22-fluxus/"
 
 [[redirects]]
 from = "/jenia-filatova-artistic-convergence/index.html"
@@ -43,8 +59,12 @@ from = "/meta-reflection-lets-be-realistic/index.html"
 to = "/posts/2023-02-17-meta-reflection-lets-be-realistic/"
 
 [[redirects]]
+from = "/posts/2025-05-17-the-cupidon-effect/index.html"
+to = "/en/posts/2025-05-17-the-cupidon-effect/"
+
+[[redirects]]
 from = "/nocte-statuae/index.html"
-to = "/posts/2025-02-23-nocte-statuae/"
+to = "/en/posts/2025-02-23-nocte-statuae/"
 
 [[redirects]]
 from = "/kat-graham-shades-of-kat/index.html"
@@ -75,12 +95,24 @@ from = "/around-la-brea/index.html"
 to = "/posts/2023-10-31-around-la-brea/"
 
 [[redirects]]
+from = "/posts/2024-10-25-dark-lights/index.html"
+to = "/en/posts/2024-10-25-dark-lights/"
+
+[[redirects]]
 from = "/fever-dream/index.html"
 to = "/posts/2024-08-14-fever-dream/"
 
 [[redirects]]
 from = "/posts/2026-06-18-humbe/index.html"
 to = "/posts/2026-06-18-humbe-old/"
+
+[[redirects]]
+from = "/posts/fashion/index.html"
+to = "/en/posts/fashion/"
+
+[[redirects]]
+from = "/posts/type/interviews/index.html"
+to = "/en/posts/type/interviews/"
 
 [[redirects]]
 from = "/journee-wwf-oceandetox-the-first-metaverse-for-a-good-cause/index.html"
@@ -111,12 +143,24 @@ from = "/siren/index.html"
 to = "/posts/2023-07-14-siren/"
 
 [[redirects]]
+from = "/posts/2025-04-09-eden-golan/index.html"
+to = "/en/posts/2025-04-09-eden-golan/"
+
+[[redirects]]
 from = "/la-nuit/index.html"
 to = "/posts/2023-11-03-la-nuit/"
 
 [[redirects]]
+from = "/posts/2024-11-01-transhumance/index.html"
+to = "/en/posts/2024-11-01-transhumance/"
+
+[[redirects]]
 from = "/neo-modern-breath/index.html"
 to = "/posts/2024-06-15-neo-modern-breath/"
+
+[[redirects]]
+from = "/posts/type/editorial/index.html"
+to = "/en/posts/type/editorial/"
 
 [[redirects]]
 from = "/wanderlust/index.html"
@@ -132,7 +176,7 @@ to = "/posts/2023-11-24-dior-x-parley-for-the-oceans/"
 
 [[redirects]]
 from = "/the-cupidon-effect/index.html"
-to = "/posts/2025-05-17-the-cupidon-effect/"
+to = "/en/posts/2025-05-17-the-cupidon-effect/"
 
 [[redirects]]
 from = "/love-energy/index.html"
@@ -163,8 +207,16 @@ from = "/brighton-by-the-sea/index.html"
 to = "/posts/2023-04-16-brighton-by-the-sea/"
 
 [[redirects]]
+from = "/job-offers/index.html"
+to = "/en/job-offers/"
+
+[[redirects]]
 from = "/sparse-woman/index.html"
 to = "/posts/2023-12-13-sparse-woman/"
+
+[[redirects]]
+from = "/organizations/index.html"
+to = "/en/organizations/"
 
 [[redirects]]
 from = "/backstage-ballet/index.html"
@@ -188,7 +240,7 @@ to = "/posts/2024-02-15-the-creator/"
 
 [[redirects]]
 from = "/90s-kids/index.html"
-to = "/posts/2023-05-26-90s-kids/"
+to = "/en/posts/2023-05-26-90s-kids/"
 
 [[redirects]]
 from = "/defiance/index.html"
@@ -212,15 +264,23 @@ to = "/posts/2023-02-16-brutalist-utopia/"
 
 [[redirects]]
 from = "/eden-golan/index.html"
-to = "/posts/2025-04-09-eden-golan/"
+to = "/en/posts/2025-04-09-eden-golan/"
 
 [[redirects]]
 from = "/opacity/index.html"
 to = "/posts/2023-04-26-opacity/"
 
 [[redirects]]
+from = "/team/laura-knoops/posts/index.html"
+to = "/en/team/laura-knoops/posts/"
+
+[[redirects]]
 from = "/closer/index.html"
 to = "/posts/2024-02-29-closer/"
+
+[[redirects]]
+from = "/posts/2025-02-23-nocte-statuae/index.html"
+to = "/en/posts/2025-02-23-nocte-statuae/"
 
 [[redirects]]
 from = "/fashion-backstage/index.html"
@@ -229,6 +289,10 @@ to = "/posts/2024-09-13-fashion-backstage/"
 [[redirects]]
 from = "/before-the-after-hours/index.html"
 to = "/posts/2023-12-22-before-the-after-hours/"
+
+[[redirects]]
+from = "/posts/2026-09-11-lanserhof-sylt/index.html"
+to = "/en/posts/2026-09-11-lanserhof-sylt/"
 
 [[redirects]]
 from = "/to-become/index.html"
@@ -273,6 +337,10 @@ to = "/posts/2023-04-17-trichromatic/"
 [[redirects]]
 from = "/luminous/index.html"
 to = "/posts/2024-07-15-luminous/"
+
+[[redirects]]
+from = "/posts/2024-10-25-maye-musk-bold-blue/index.html"
+to = "/en/posts/2024-10-25-maye-musk-bold-blue/"
 
 [[redirects]]
 from = "/london-thunder/index.html"
@@ -331,6 +399,10 @@ from = "/car-park/index.html"
 to = "/posts/2024-08-14-car-park/"
 
 [[redirects]]
+from = "/posts/index.html"
+to = "/en/posts/"
+
+[[redirects]]
 from = "/susan-duff-endless-love/index.html"
 to = "/posts/2024-10-18-susan-duff-endless-love/"
 
@@ -344,7 +416,7 @@ to = "/posts/2024-01-09-elle-macpherson-the-power-of-intuitive-living/"
 
 [[redirects]]
 from = "/across-shameik-verse/index.html"
-to = "/posts/2023-06-27-across-shameik-verse/"
+to = "/en/posts/2023-06-27-across-shameik-verse/"
 
 [[redirects]]
 from = "/on-the-other-side/index.html"
@@ -371,12 +443,24 @@ from = "/pink-me-im-dreaming/index.html"
 to = "/posts/2023-08-01-pink-me-im-dreaming/"
 
 [[redirects]]
+from = "/team/frank-herbrand/posts/index.html"
+to = "/en/team/frank-herbrand/posts/"
+
+[[redirects]]
+from = "/posts/2024-10-23-a-infinitenot-an-ai-story/index.html"
+to = "/en/posts/2024-10-23-a-infinitenot-an-ai-story/"
+
+[[redirects]]
 from = "/alessandra-ambrosio-captured-elegance/index.html"
-to = "/posts/2023-10-24-alessandra-ambrosio-captured-elegance/"
+to = "/en/posts/2023-10-24-alessandra-ambrosio-captured-elegance/"
 
 [[redirects]]
 from = "/stephen-brown-visionary-unveiled/index.html"
 to = "/posts/2023-05-31-stephen-brown-visionary-unveiled/"
+
+[[redirects]]
+from = "/posts/fashion/fashion-1/index.html"
+to = "/en/posts/fashion/fashion-1/"
 
 [[redirects]]
 from = "/sail-away/index.html"
@@ -411,6 +495,10 @@ from = "/reflected-illusions/index.html"
 to = "/posts/2024-10-22-reflected-illusions/"
 
 [[redirects]]
+from = "/posts/2024-05-22-alvaro/index.html"
+to = "/en/posts/2024-05-22-alvaro/"
+
+[[redirects]]
 from = "/inner-bloom/index.html"
 to = "/posts/2024-10-22-inner-bloom/"
 
@@ -424,7 +512,7 @@ to = "/posts/2024-08-27-house-of-orsini/"
 
 [[redirects]]
 from = "/alba-de-la-fuente-trailblazing-architect/index.html"
-to = "/posts/2023-08-03-alba-de-la-fuente-trailblazing-architect/"
+to = "/en/posts/2023-08-03-alba-de-la-fuente-trailblazing-architect/"
 
 [[redirects]]
 from = "/ode-to-self/index.html"
@@ -452,15 +540,23 @@ to = "/posts/2023-12-19-overture/"
 
 [[redirects]]
 from = "/am/index.html"
-to = "/posts/2024-05-27-am/"
+to = "/en/posts/2024-05-27-am/"
+
+[[redirects]]
+from = "/posts/2023-08-03-alba-de-la-fuente-trailblazing-architect/index.html"
+to = "/en/posts/2023-08-03-alba-de-la-fuente-trailblazing-architect/"
 
 [[redirects]]
 from = "/color-ecstasy/index.html"
 to = "/posts/2023-04-13-color-ecstasy/"
 
 [[redirects]]
+from = "/posts/2025-02-21-maksim/index.html"
+to = "/en/posts/2025-02-21-maksim/"
+
+[[redirects]]
 from = "/a-future-in-motion/index.html"
-to = "/posts/2023-10-26-a-future-in-motion/"
+to = "/en/posts/2023-10-26-a-future-in-motion/"
 
 [[redirects]]
 from = "/work-hard-play-hard/index.html"
@@ -476,7 +572,7 @@ to = "/posts/2024-10-20-shades-of-us/"
 
 [[redirects]]
 from = "/a-infinitenot-an-ai-story/index.html"
-to = "/posts/2024-10-23-a-infinitenot-an-ai-story/"
+to = "/en/posts/2024-10-23-a-infinitenot-an-ai-story/"
 
 [[redirects]]
 from = "/unraveling-the-threads-of-success/index.html"
@@ -491,24 +587,40 @@ from = "/underwater-dreams/index.html"
 to = "/posts/2023-07-03-underwater-dreams/"
 
 [[redirects]]
+from = "/posts/culture/index.html"
+to = "/en/posts/culture/"
+
+[[redirects]]
 from = "/the-light-beyond-the-moon/index.html"
 to = "/posts/2023-12-23-the-light-beyond-the-moon/"
 
 [[redirects]]
 from = "/a-brazilian-tale/index.html"
-to = "/posts/2023-04-12-a-brazilian-tale/"
+to = "/en/posts/2023-04-12-a-brazilian-tale/"
 
 [[redirects]]
 from = "/the-beginning-and-the-end/index.html"
 to = "/posts/2023-07-05-the-beginning-and-the-end/"
 
 [[redirects]]
+from = "/posts/2023-05-26-90s-kids/index.html"
+to = "/en/posts/2023-05-26-90s-kids/"
+
+[[redirects]]
+from = "/posts/unique-travel/index.html"
+to = "/en/posts/unique-travel/"
+
+[[redirects]]
 from = "/waters-whisper/index.html"
 to = "/posts/2023-07-06-waters-whisper/"
 
 [[redirects]]
+from = "/posts/2023-04-12-a-brazilian-tale/index.html"
+to = "/en/posts/2023-04-12-a-brazilian-tale/"
+
+[[redirects]]
 from = "/maksim/index.html"
-to = "/posts/2025-02-21-maksim/"
+to = "/en/posts/2025-02-21-maksim/"
 
 [[redirects]]
 from = "/autoportrait-of-a-muse/index.html"
@@ -516,11 +628,11 @@ to = "/posts/2024-07-05-autoportrait-of-a-muse/"
 
 [[redirects]]
 from = "/aeschne/index.html"
-to = "/posts/2023-05-22-aeschne/"
+to = "/en/posts/2023-05-22-aeschne/"
 
 [[redirects]]
 from = "/davide-corona/index.html"
-to = "/posts/2024-10-30-davide-corona/"
+to = "/en/posts/2024-10-30-davide-corona/"
 
 [[redirects]]
 from = "/the-carlton-chameleon/index.html"
@@ -537,6 +649,10 @@ to = "/posts/2023-10-27-flow/"
 [[redirects]]
 from = "/s-o-s/index.html"
 to = "/posts/2023-07-12-s-o-s/"
+
+[[redirects]]
+from = "/posts/2023-06-27-across-shameik-verse/index.html"
+to = "/en/posts/2023-06-27-across-shameik-verse/"
 
 [[redirects]]
 from = "/beauty-in-the-dark/index.html"
@@ -571,12 +687,24 @@ from = "/aliens/index.html"
 to = "/posts/2023-12-18-aliens/"
 
 [[redirects]]
+from = "/posts/spotlight/index.html"
+to = "/en/posts/spotlight/"
+
+[[redirects]]
+from = "/posts/digital-revolution/index.html"
+to = "/en/posts/digital-revolution/"
+
+[[redirects]]
 from = "/take-a-bow/index.html"
 to = "/posts/2023-11-25-take-a-bow/"
 
 [[redirects]]
 from = "/24h-in-zurich-guide/index.html"
-to = "/posts/2023-02-03-24h-in-zurich-guide/"
+to = "/en/posts/2023-02-03-24h-in-zurich-guide/"
+
+[[redirects]]
+from = "/posts/2023-12-18-addicted/index.html"
+to = "/en/posts/2023-12-18-addicted/"
 
 [[redirects]]
 from = "/the-world-is-a-skirt-i-want-to-lift-up/index.html"
@@ -588,7 +716,7 @@ to = "/posts/2024-04-17-sunset-serenade/"
 
 [[redirects]]
 from = "/transhumance/index.html"
-to = "/posts/2024-11-01-transhumance/"
+to = "/en/posts/2024-11-01-transhumance/"
 
 [[redirects]]
 from = "/summer-love-story/index.html"
@@ -600,7 +728,7 @@ to = "/posts/2024-03-30-chiara-oscuro/"
 
 [[redirects]]
 from = "/dark-lights/index.html"
-to = "/posts/2024-10-25-dark-lights/"
+to = "/en/posts/2024-10-25-dark-lights/"
 
 [[redirects]]
 from = "/triplique/index.html"
@@ -624,7 +752,7 @@ to = "/posts/2024-10-22-limitless/"
 
 [[redirects]]
 from = "/addicted/index.html"
-to = "/posts/2023-12-18-addicted/"
+to = "/en/posts/2023-12-18-addicted/"
 
 [[redirects]]
 from = "/beyond-measure/index.html"
@@ -651,12 +779,24 @@ from = "/communities-in-the-world-of-bits/index.html"
 to = "/posts/2023-11-24-communities-in-the-world-of-bits/"
 
 [[redirects]]
+from = "/posts/beauty/index.html"
+to = "/en/posts/beauty/"
+
+[[redirects]]
 from = "/wet/index.html"
 to = "/posts/2023-12-23-wet/"
 
 [[redirects]]
 from = "/menu-a-la-carte/index.html"
 to = "/posts/2024-01-03-menu-a-la-carte/"
+
+[[redirects]]
+from = "/team/frank-herbrand/index.html"
+to = "/en/team/frank-herbrand/"
+
+[[redirects]]
+from = "/posts/2023-02-03-24h-in-zurich-guide/index.html"
+to = "/en/posts/2023-02-03-24h-in-zurich-guide/"
 
 [[redirects]]
 from = "/unidentified-bubble/index.html"
@@ -707,6 +847,10 @@ from = "/jon-kortajarena-infinite-charisma/index.html"
 to = "/posts/2024-10-19-jon-kortajarena-infinite-charisma/"
 
 [[redirects]]
+from = "/posts/2024-10-30-davide-corona/index.html"
+to = "/en/posts/2024-10-30-davide-corona/"
+
+[[redirects]]
 from = "/the-rose/index.html"
 to = "/posts/2023-12-13-the-rose/"
 
@@ -717,6 +861,10 @@ to = "/posts/2023-06-26-raphael-mazzucco-the-canadian-visionary-behind-the-lens/
 [[redirects]]
 from = "/colin-phelan/index.html"
 to = "/posts/2023-02-17-colin-phelan/"
+
+[[redirects]]
+from = "/posts/2023-05-22-aeschne/index.html"
+to = "/en/posts/2023-05-22-aeschne/"
 
 [[redirects]]
 from = "/ruby-rhapsody/index.html"
@@ -735,6 +883,10 @@ from = "/the-color-blue/index.html"
 to = "/posts/2023-05-11-the-color-blue/"
 
 [[redirects]]
+from = "/posts/culture/arts/index.html"
+to = "/en/posts/culture/arts/"
+
+[[redirects]]
 from = "/meta-get-ready-what-is-the-metaverse/index.html"
 to = "/posts/2023-02-18-meta-get-ready-what-is-the-metaverse/"
 
@@ -748,15 +900,23 @@ to = "/posts/2023-02-09-oramavr-medical-vr-training/"
 
 [[redirects]]
 from = "/fluxus/index.html"
-to = "/posts/2024-10-22-fluxus/"
+to = "/en/posts/2024-10-22-fluxus/"
+
+[[redirects]]
+from = "/posts/on-the-cover/index.html"
+to = "/en/posts/on-the-cover/"
 
 [[redirects]]
 from = "/fortune-teller/index.html"
 to = "/posts/2023-04-16-fortune-teller/"
 
 [[redirects]]
+from = "/posts/2023-10-26-a-future-in-motion/index.html"
+to = "/en/posts/2023-10-26-a-future-in-motion/"
+
+[[redirects]]
 from = "/hannah-widmer/index.html"
-to = "/posts/2026-07-29-hannah-widmer/"
+to = "/en/posts/2026-07-29-hannah-widmer/"
 
 [[redirects]]
 from = "/indira-varma/index.html"
@@ -767,8 +927,20 @@ from = "/common-threads/index.html"
 to = "/posts/2023-12-26-common-threads/"
 
 [[redirects]]
+from = "/posts/2023-10-24-alessandra-ambrosio-captured-elegance/index.html"
+to = "/en/posts/2023-10-24-alessandra-ambrosio-captured-elegance/"
+
+[[redirects]]
+from = "/posts/2024-05-27-am/index.html"
+to = "/en/posts/2024-05-27-am/"
+
+[[redirects]]
 from = "/beauty-disrupted-rebels-with-a-cause/index.html"
 to = "/posts/2023-02-07-beauty-disrupted-rebels-with-a-cause/"
+
+[[redirects]]
+from = "/posts/2023-05-09-all-the-things-i-used-to-see/index.html"
+to = "/en/posts/2023-05-09-all-the-things-i-used-to-see/"
 
 [[redirects]]
 from = "/hear-me-out/index.html"
@@ -792,11 +964,15 @@ to = "/posts/2023-04-24-cara/"
 
 [[redirects]]
 from = "/humbe/index.html"
-to = "/posts/2026-06-19-humbe/"
+to = "/en/posts/2026-06-19-humbe/"
 
 [[redirects]]
 from = "/momentx/index.html"
 to = "/posts/2023-02-09-momentx/"
+
+[[redirects]]
+from = "/team/laura-knoops/index.html"
+to = "/en/team/laura-knoops/"
 
 [[redirects]]
 from = "/meta-buzz-open-24-7/index.html"
@@ -808,7 +984,7 @@ to = "/posts/2023-07-18-enter-the-bath-house/"
 
 [[redirects]]
 from = "/maye-musk-bold-blue/index.html"
-to = "/posts/2024-10-25-maye-musk-bold-blue/"
+to = "/en/posts/2024-10-25-maye-musk-bold-blue/"
 
 [[redirects]]
 from = "/emerge-from-the-surreal/index.html"
@@ -847,6 +1023,10 @@ from = "/lionheart/index.html"
 to = "/posts/2023-02-16-lionheart/"
 
 [[redirects]]
+from = "/posts/fab-collab/index.html"
+to = "/en/posts/fab-collab/"
+
+[[redirects]]
 from = "/flashing-lights/index.html"
 to = "/posts/2023-10-19-flashing-lights/"
 
@@ -872,7 +1052,7 @@ to = "/posts/2023-02-03-chocolate-story-its-a-chocolate/"
 
 [[redirects]]
 from = "/alvaro/index.html"
-to = "/posts/2024-05-22-alvaro/"
+to = "/en/posts/2024-05-22-alvaro/"
 
 [[redirects]]
 from = "/the-vitruvian-woman/index.html"
@@ -881,6 +1061,10 @@ to = "/posts/2023-04-16-the-vitruvian-woman/"
 [[redirects]]
 from = "/life-in-dreamscape/index.html"
 to = "/posts/2023-04-25-life-in-dreamscape/"
+
+[[redirects]]
+from = "/posts/type/index.html"
+to = "/en/posts/type/"
 
 [[redirects]]
 from = "/reviving-60s/index.html"
@@ -916,11 +1100,15 @@ to = "/posts/2024-08-17-dark-fantasy/"
 
 [[redirects]]
 from = "/abyss/index.html"
-to = "/posts/2024-10-18-abyss/"
+to = "/en/posts/2024-10-18-abyss/"
 
 [[redirects]]
 from = "/gliding-shadows/index.html"
 to = "/posts/2023-11-18-gliding-shadows/"
+
+[[redirects]]
+from = "/posts/2024-10-18-abyss/index.html"
+to = "/en/posts/2024-10-18-abyss/"
 
 [[redirects]]
 from = "/girls-remember-dont-smile-walk-straight-look-tough/index.html"
@@ -952,5 +1140,5 @@ to = "/posts/2023-06-15-planet-huet/"
 
 [[redirects]]
 from = "/all-the-things-i-used-to-see/index.html"
-to = "/posts/2023-05-09-all-the-things-i-used-to-see/"
+to = "/en/posts/2023-05-09-all-the-things-i-used-to-see/"
 
