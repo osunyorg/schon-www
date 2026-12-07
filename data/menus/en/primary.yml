@@ -3,7 +3,7 @@ title: Main menu
 items:
 - title: Style
   slug: style
-  target: "/posts/fashion/"
+  target: "/en/posts/fashion/"
   kind: category
   new_tab: false
   children: []
@@ -12,7 +12,7 @@ items:
   file: content/en/posts_categories/fashion/_index.html
 - title: Beauty
   slug: beauty
-  target: "/posts/beauty/"
+  target: "/en/posts/beauty/"
   kind: category
   new_tab: false
   children: []
@@ -21,7 +21,7 @@ items:
   file: content/en/posts_categories/beauty/_index.html
 - title: Unique Travel
   slug: unique-travel
-  target: "/posts/unique-travel/"
+  target: "/en/posts/unique-travel/"
   kind: category
   new_tab: false
   children: []
@@ -30,7 +30,7 @@ items:
   file: content/en/posts_categories/unique-travel/_index.html
 - title: Culture
   slug: culture
-  target: "/posts/culture/"
+  target: "/en/posts/culture/"
   kind: category
   new_tab: false
   children: []
