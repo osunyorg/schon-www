@@ -503,10 +503,6 @@ from = "/before-the-after-hours/index.html"
 to = "/en/posts/2023-12-22-before-the-after-hours/"
 
 [[redirects]]
-from = "/posts/2026-09-11-lanserhof-sylt/index.html"
-to = "/en/posts/2026-09-11-lanserhof-sylt/"
-
-[[redirects]]
 from = "/posts/2023-02-16-lionheart/index.html"
 to = "/en/posts/2023-02-16-lionheart/"
 
