@@ -463,6 +463,10 @@ from = "/posts/2024-08-01-ivan-pellicer/index.html"
 to = "/en/posts/2024-08-01-ivan-pellicer/"
 
 [[redirects]]
+from = "/fr/actualites/2026-12-14-lanserhof-sylt/index.html"
+to = "/fr/actualites/2026-11-03-lanserhof-sylt/"
+
+[[redirects]]
 from = "/brutalist-utopia/index.html"
 to = "/en/posts/2023-02-16-brutalist-utopia/"
 
@@ -1579,6 +1583,10 @@ from = "/posts/2023-02-16-nailzzz/index.html"
 to = "/en/posts/2023-02-16-nailzzz/"
 
 [[redirects]]
+from = "/it/actualites/2026-12-14-lanserhof-sylt/index.html"
+to = "/it/actualites/2026-11-03-lanserhof-sylt/"
+
+[[redirects]]
 from = "/posts/2023-12-13-sparse-woman/index.html"
 to = "/en/posts/2023-12-13-sparse-woman/"
 
@@ -1629,6 +1637,10 @@ to = "/en/posts/2026-07-29-hannah-widmer/"
 [[redirects]]
 from = "/posts/2023-10-25-blueboy-ride/index.html"
 to = "/en/posts/2023-10-25-blueboy-ride/"
+
+[[redirects]]
+from = "/en/posts/2026-12-14-lanserhof-sylt/index.html"
+to = "/en/posts/2026-11-03-lanserhof-sylt/"
 
 [[redirects]]
 from = "/indira-varma/index.html"
@@ -1789,6 +1801,10 @@ to = "/en/posts/2024-03-12-bipolar/"
 [[redirects]]
 from = "/posts/2024-02-12-fierce-elegance/index.html"
 to = "/en/posts/2024-02-12-fierce-elegance/"
+
+[[redirects]]
+from = "/de/actualites/2026-12-14-lanserhof-sylt/index.html"
+to = "/de/actualites/2026-11-03-lanserhof-sylt/"
 
 [[redirects]]
 from = "/screen-time/index.html"
