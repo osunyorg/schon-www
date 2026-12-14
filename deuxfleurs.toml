@@ -315,10 +315,6 @@ from = "/posts/type/editorial/index.html"
 to = "/en/posts/type/editorial/"
 
 [[redirects]]
-from = "/wanderlust/index.html"
-to = "/en/posts/2023-04-17-wanderlust/"
-
-[[redirects]]
 from = "/time-dilation/index.html"
 to = "/en/posts/2024-06-12-time-dilation/"
 
@@ -1017,10 +1013,6 @@ to = "/en/posts/2024-10-23-a-infinitenot-an-ai-story/"
 [[redirects]]
 from = "/unraveling-the-threads-of-success/index.html"
 to = "/en/posts/2023-08-18-unraveling-the-threads-of-success/"
-
-[[redirects]]
-from = "/posts/2023-04-17-wanderlust/index.html"
-to = "/en/posts/2023-04-17-wanderlust/"
 
 [[redirects]]
 from = "/posts/2023-04-16-the-vitruvian-woman/index.html"
