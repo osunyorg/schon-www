@@ -648,7 +648,7 @@ to = "/en/posts/2024-02-18-la-boheme/"
 
 [[redirects]]
 from = "/posts/2024-04-17-sunset-serenade/index.html"
-to = "/en/posts/2024-04-17-sunset-serenade/"
+to = "/en/posts/2026-12-14-sunset-serenade/"
 
 [[redirects]]
 from = "/merry-widows/index.html"
@@ -1107,6 +1107,10 @@ from = "/waters-whisper/index.html"
 to = "/en/posts/2023-07-06-waters-whisper/"
 
 [[redirects]]
+from = "/en/posts/2024-04-17-sunset-serenade/index.html"
+to = "/en/posts/2026-12-14-sunset-serenade/"
+
+[[redirects]]
 from = "/posts/2023-05-05-thomas-anthony-olajide/index.html"
 to = "/en/posts/2023-05-05-thomas-anthony-olajide/"
 
@@ -1264,7 +1268,7 @@ to = "/en/posts/2023-05-17-the-world-is-a-skirt-i-want-to-lift-up/"
 
 [[redirects]]
 from = "/sunset-serenade/index.html"
-to = "/en/posts/2024-04-17-sunset-serenade/"
+to = "/en/posts/2026-12-14-sunset-serenade/"
 
 [[redirects]]
 from = "/transhumance/index.html"
