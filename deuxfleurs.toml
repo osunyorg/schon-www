@@ -415,6 +415,10 @@ from = "/posts/2023-11-18-generative-fill/index.html"
 to = "/en/posts/2023-11-18-generative-fill/"
 
 [[redirects]]
+from = "/en/posts/2026-12-14-luma-arles-1/index.html"
+to = "/en/posts/2026-12-13-luma-arles-1/"
+
+[[redirects]]
 from = "/freeze-frame/index.html"
 to = "/en/posts/2023-10-18-freeze-frame/"
 
