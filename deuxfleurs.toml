@@ -99,6 +99,10 @@ from = "/posts/2024-08-14-car-park/index.html"
 to = "/en/posts/2024-08-14-car-park/"
 
 [[redirects]]
+from = "/en/posts/2026-12-14-the-last-magic-trick/index.html"
+to = "/en/posts/2026-12-12-the-last-magic-trick/"
+
+[[redirects]]
 from = "/kat-graham-shades-of-kat/index.html"
 to = "/en/posts/2024-06-15-kat-graham-shades-of-kat/"
 
@@ -677,6 +681,10 @@ to = "/en/posts/2024-08-14-car-park/"
 [[redirects]]
 from = "/posts/2023-12-22-before-the-after-hours/index.html"
 to = "/en/posts/2023-12-22-before-the-after-hours/"
+
+[[redirects]]
+from = "/en/posts/2026-12-14-cindy-crawford-omega/index.html"
+to = "/en/posts/2026-12-02-cindy-crawford-omega/"
 
 [[redirects]]
 from = "/posts/index.html"
