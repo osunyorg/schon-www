@@ -231,12 +231,16 @@ from = "/posts/2023-11-03-la-nuit/index.html"
 to = "/en/posts/2023-11-03-la-nuit/"
 
 [[redirects]]
+from = "/en/posts/2024-03-09-zoe-pastelle/index.html"
+to = "/en/posts/2024-02-20-zoe-pastelle/"
+
+[[redirects]]
 from = "/bloom/index.html"
 to = "/en/posts/2023-10-21-bloom/"
 
 [[redirects]]
 from = "/posts/2024-03-09-zoe-pastelle/index.html"
-to = "/en/posts/2024-03-09-zoe-pastelle/"
+to = "/en/posts/2024-02-20-zoe-pastelle/"
 
 [[redirects]]
 from = "/rainbow/index.html"
@@ -896,7 +900,7 @@ to = "/en/posts/2024-04-15-surreal/"
 
 [[redirects]]
 from = "/zoe-pastelle/index.html"
-to = "/en/posts/2024-03-09-zoe-pastelle/"
+to = "/en/posts/2024-02-20-zoe-pastelle/"
 
 [[redirects]]
 from = "/beauty-building/index.html"
