@@ -1379,6 +1379,10 @@ from = "/communities-in-the-world-of-bits/index.html"
 to = "/en/posts/2023-11-24-communities-in-the-world-of-bits/"
 
 [[redirects]]
+from = "/en/posts/2026-12-14-nailzzz/index.html"
+to = "/en/posts/2023-02-16-nailzzz/"
+
+[[redirects]]
 from = "/posts/beauty/index.html"
 to = "/en/posts/beauty/"
 
