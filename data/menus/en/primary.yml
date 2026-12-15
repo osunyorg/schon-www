@@ -28,6 +28,15 @@ items:
   descendants_targets: []
   path: "/posts_categories/longevity"
   file: content/en/posts_categories/longevity/_index.html
+- title: Impact
+  slug: impact
+  target: "/en/posts/impact/"
+  kind: category
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/posts_categories/impact"
+  file: content/en/posts_categories/impact/_index.html
 - title: Unique Travel
   slug: unique-travel
   target: "/en/posts/unique-travel/"
@@ -37,4 +46,13 @@ items:
   descendants_targets: []
   path: "/posts_categories/unique-travel"
   file: content/en/posts_categories/unique-travel/_index.html
+- title: Culture
+  slug: culture
+  target: "/en/posts/culture/"
+  kind: category
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/posts_categories/culture"
+  file: content/en/posts_categories/culture/_index.html
 
