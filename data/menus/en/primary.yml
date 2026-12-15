@@ -6,48 +6,8 @@ items:
   target: "/en/posts/fashion/"
   kind: category
   new_tab: false
-  children:
-  - title: Fashion
-    slug: fashion
-    target: "/en/posts/fashion/fashion-1/"
-    kind: category
-    new_tab: false
-    children: []
-    descendants_targets: []
-    path: "/posts_categories/fashion/fashion-1"
-    file: content/en/posts_categories/fashion/fashion-1/_index.html
-  - title: Watches
-    slug: watches
-    target: "/en/posts/fashion/watches/"
-    kind: category
-    new_tab: false
-    children: []
-    descendants_targets: []
-    path: "/posts_categories/fashion/watches"
-    file: content/en/posts_categories/fashion/watches/_index.html
-  - title: Jewellery
-    slug: jewellery
-    target: "/en/posts/fashion/jewellery/"
-    kind: category
-    new_tab: false
-    children: []
-    descendants_targets: []
-    path: "/posts_categories/fashion/jewellery"
-    file: content/en/posts_categories/fashion/jewellery/_index.html
-  - title: Talent Interviews
-    slug: talent-interviews
-    target: "/en/posts/fashion/talent-interviews/"
-    kind: category
-    new_tab: false
-    children: []
-    descendants_targets: []
-    path: "/posts_categories/fashion/talent-interviews"
-    file: content/en/posts_categories/fashion/talent-interviews/_index.html
-  descendants_targets:
-  - "/en/posts/fashion/fashion-1/"
-  - "/en/posts/fashion/jewellery/"
-  - "/en/posts/fashion/talent-interviews/"
-  - "/en/posts/fashion/watches/"
+  children: []
+  descendants_targets: []
   path: "/posts_categories/fashion"
   file: content/en/posts_categories/fashion/_index.html
 - title: Beauty
