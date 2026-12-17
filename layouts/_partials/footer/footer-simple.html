@@ -1,0 +1,29 @@
+<div class="container">
+  <div class="footer-logo">
+    {{ partial "footer/logo.html" }}
+  </div>
+  <p>{{ safeHTML (i18n "commons.footer.instagram") }}</p>
+</div>
+
+<div class="container">
+  <div class="footer-menu">
+    {{ partial "commons/menu.html" (dict
+      "kind" "primary"
+      "has_i18n" false
+      "context" .
+    ) }}
+  </div>
+  <div class="footer-about">
+    {{ partial "commons/menu.html" (dict
+      "kind" "about-menu"
+      "has_i18n" false
+      "context" .
+    ) }}
+  </div>
+</div>
+
+<div class="container">
+  <div class="footer-legals">
+    {{ partial "footer/legals.html" . }}
+  </div>
+</div>

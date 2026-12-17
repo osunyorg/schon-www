@@ -1,0 +1,66 @@
+footer#document-footer
+
+    .container
+        &:first-child
+            p
+                font-size: $footer-social-size
+                line-height: $footer-social-line-height
+                font-weight: bolder
+            .footer-logo
+                order: 2
+        &:nth-child(2)
+            position: relative
+            &::before
+                background: $color-text-alt-light
+                content: ''
+                height: 1px
+                left: var(--grid-gutter)
+                position: absolute
+                right: var(--grid-gutter)
+                top: 0
+        + .container
+            padding-top: space(6)
+
+    .footer-menu
+        font-weight: bold
+        .nav-search,
+        .primary-i18n
+            display: none
+
+    .footer-legals
+        li
+            > span, 
+            > a 
+                color: $color-text-alt-light
+
+    @include media-breakpoint-up(desktop)
+        .container:first-child
+            padding-bottom: space(14)
+            p
+                font-size: $footer-social-size-desktop
+
+        .footer-menu,
+        .nav-legal,
+        .footer-menu ul,
+        .footer-about ul
+            align-items: baseline
+            display: flex
+            flex-wrap: wrap
+            gap: space(6)
+            > li
+                margin-top: 0
+
+        .footer-legals
+            &, ul
+                width: 100%
+            .footer-i18n
+                margin-left: auto
+                margin-top: 0
+                min-width: unset
+                // div
+                //     display: block
+                //     position: relative
+                //     margin: unset
+                //     bottom: unset
+                //     top: unset
+                //     left: unset
