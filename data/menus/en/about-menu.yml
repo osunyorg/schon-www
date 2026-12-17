@@ -1,0 +1,32 @@
+---
+title: About menu
+items:
+- title: About us
+  slug: about-us
+  target: ''
+  kind: blank
+  new_tab: false
+  children: []
+  descendants_targets: []
+- title: Advertise with us
+  slug: advertise-with-us
+  target: ''
+  kind: blank
+  new_tab: false
+  children: []
+  descendants_targets: []
+- title: Contact
+  slug: contact
+  target: ''
+  kind: blank
+  new_tab: false
+  children: []
+  descendants_targets: []
+- title: Shop
+  slug: shop
+  target: "#"
+  kind: url
+  new_tab: true
+  children: []
+  descendants_targets: []
+
