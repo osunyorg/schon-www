@@ -1,6 +1,13 @@
 ---
 title: Legal
 items:
+- title: "© 2026 Schön! Switzerland"
+  slug: 2026-schon-switzerland
+  target: ''
+  kind: blank
+  new_tab: false
+  children: []
+  descendants_targets: []
 - title: Privacy policy
   slug: privacy-policy
   target: "/en/privacy-policy/"
