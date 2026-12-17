@@ -1,0 +1,20 @@
+.posts_categories__term
+    .children-categories
+        background: var(--color-text)
+        color: var(--color-background)
+        padding-top: $spacing-1
+        padding-bottom: $spacing-1
+        margin: 0
+        position: sticky
+        top: 0
+        transition: top $header-sticky-transition
+        z-index: $zindex-header
+        html.has-menu-sticky.is-scrolling-up &
+            top: var(--header-height)
+        li
+            a
+                @include meta
+                text-decoration-color: transparent
+                text-transform: lowercase
+
+
