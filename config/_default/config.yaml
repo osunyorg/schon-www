@@ -1,4 +1,6 @@
-theme: osuny
+theme:
+  - osuny
+  - osuny-plugin-burger-menu
 _merge: deep
 params:
   summary:

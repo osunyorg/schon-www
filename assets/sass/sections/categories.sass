@@ -2,13 +2,15 @@
     .children-categories
         background: var(--color-text)
         color: var(--color-background)
-        padding-top: $spacing-1
-        padding-bottom: $spacing-1
         margin: 0
+        padding: $spacing-1 0
         position: sticky
         top: 0
         transition: top $header-sticky-transition
+        width: 100%
         z-index: $zindex-header
+        > ul
+            @include container
         html.has-menu-sticky.is-scrolling-up &
             top: var(--header-height)
         li
@@ -16,7 +18,6 @@
                 @include meta
                 text-decoration-color: transparent
                 text-transform: lowercase
-
 
 .posts__page
     .block
