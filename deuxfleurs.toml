@@ -99,6 +99,10 @@ from = "/posts/2024-08-14-car-park/index.html"
 to = "/en/posts/2024-08-14-car-park/"
 
 [[redirects]]
+from = "/en/posts/2026-12-18-in-the-world-of-petite-meller-an-alchemist-of-sound-and-style/index.html"
+to = "/en/posts/2024-03-08-in-the-world-of-petite-meller-an-alchemist-of-sound-and-style/"
+
+[[redirects]]
 from = "/en/posts/2026-12-14-the-last-magic-trick/index.html"
 to = "/en/posts/2026-12-12-the-last-magic-trick/"
 
