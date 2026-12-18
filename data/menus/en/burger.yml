@@ -1,0 +1,107 @@
+---
+title: Burger
+items:
+- title: Style
+  slug: style
+  target: "/en/posts/fashion/"
+  kind: category
+  new_tab: false
+  children:
+  - title: Fashion
+    slug: fashion
+    target: "/en/posts/fashion/fashion-1/"
+    kind: category
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/posts_categories/fashion/fashion-1"
+    file: content/en/posts_categories/fashion/fashion-1/_index.html
+  - title: Watches
+    slug: watches
+    target: "/en/posts/fashion/watches/"
+    kind: category
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/posts_categories/fashion/watches"
+    file: content/en/posts_categories/fashion/watches/_index.html
+  - title: Jewellery
+    slug: jewellery
+    target: "/en/posts/fashion/jewellery/"
+    kind: category
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/posts_categories/fashion/jewellery"
+    file: content/en/posts_categories/fashion/jewellery/_index.html
+  - title: Talent Interviews
+    slug: talent-interviews
+    target: "/en/posts/fashion/talent-interviews/"
+    kind: category
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/posts_categories/fashion/talent-interviews"
+    file: content/en/posts_categories/fashion/talent-interviews/_index.html
+  descendants_targets:
+  - "/en/posts/fashion/fashion-1/"
+  - "/en/posts/fashion/jewellery/"
+  - "/en/posts/fashion/talent-interviews/"
+  - "/en/posts/fashion/watches/"
+  path: "/posts_categories/fashion"
+  file: content/en/posts_categories/fashion/_index.html
+- title: Beauty
+  slug: beauty
+  target: "/en/posts/beauty/"
+  kind: category
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/posts_categories/beauty"
+  file: content/en/posts_categories/beauty/_index.html
+- title: Unique Travel
+  slug: unique-travel
+  target: "/en/posts/unique-travel/"
+  kind: category
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/posts_categories/unique-travel"
+  file: content/en/posts_categories/unique-travel/_index.html
+- title: Culture
+  slug: culture
+  target: "/en/posts/culture/"
+  kind: category
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/posts_categories/culture"
+  file: content/en/posts_categories/culture/_index.html
+- title: Impact
+  slug: impact
+  target: "/en/posts/impact/"
+  kind: category
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/posts_categories/impact"
+  file: content/en/posts_categories/impact/_index.html
+- title: Digital revolution
+  slug: digital-revolution
+  target: "/en/posts/digital-revolution/"
+  kind: category
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/posts_categories/digital-revolution"
+  file: content/en/posts_categories/digital-revolution/_index.html
+- title: Type
+  slug: type
+  target: "/en/posts/type/"
+  kind: category
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/posts_categories/type"
+  file: content/en/posts_categories/type/_index.html
+
