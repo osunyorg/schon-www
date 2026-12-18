@@ -5,6 +5,15 @@ h1, h2, h3, h4, h5, h6,
 body
     letter-spacing: $body-letter-spacing
 
+.block
+    .block-title
+        @include h4
+
+    article
+        [class*="-title"],
+        [class*="-subtitle"]
+            @include h5
+
 // .page__home
 //     .hero
 //         display: none
