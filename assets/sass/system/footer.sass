@@ -6,6 +6,8 @@ footer#document-footer
                 font-size: $footer-social-size
                 line-height: $footer-social-line-height
                 font-weight: bolder
+                a::after
+                    content: none
             .footer-logo
                 order: 2
         &:nth-child(2)
@@ -57,10 +59,3 @@ footer#document-footer
                 margin-left: auto
                 margin-top: 0
                 min-width: unset
-                // div
-                //     display: block
-                //     position: relative
-                //     margin: unset
-                //     bottom: unset
-                //     top: unset
-                //     left: unset
