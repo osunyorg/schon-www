@@ -719,6 +719,10 @@ from = "/posts/2024-10-20-triplique/index.html"
 to = "/en/posts/2024-10-20-triplique/"
 
 [[redirects]]
+from = "/en/posts/2024-04-15-surreal/index.html"
+to = "/en/posts/2024-07-30-surreal/"
+
+[[redirects]]
 from = "/posts/2023-11-03-blue-horizon/index.html"
 to = "/en/posts/2023-11-03-blue-horizon/"
 
@@ -753,6 +757,10 @@ to = "/en/posts/2024-06-16-beyond-the-limits/"
 [[redirects]]
 from = "/posts/2024-10-20-the-true-sight/index.html"
 to = "/en/posts/2024-10-20-the-true-sight/"
+
+[[redirects]]
+from = "/en/posts/2026-12-19-venom/index.html"
+to = "/en/posts/2024-08-18-venom/"
 
 [[redirects]]
 from = "/posts/2024-08-17-kintsugi/index.html"
@@ -824,7 +832,7 @@ to = "/en/posts/2024-04-06-subtlety/"
 
 [[redirects]]
 from = "/surreal/index.html"
-to = "/en/posts/2024-04-15-surreal/"
+to = "/en/posts/2024-07-30-surreal/"
 
 [[redirects]]
 from = "/dressx-metafashions-avatar/index.html"
@@ -916,7 +924,7 @@ to = "/en/posts/2023-07-18-midnight-cowboy/"
 
 [[redirects]]
 from = "/posts/2024-04-15-surreal/index.html"
-to = "/en/posts/2024-04-15-surreal/"
+to = "/en/posts/2024-07-30-surreal/"
 
 [[redirects]]
 from = "/zoe-pastelle/index.html"
