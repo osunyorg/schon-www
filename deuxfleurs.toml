@@ -179,10 +179,6 @@ from = "/fever-dream/index.html"
 to = "/en/posts/2024-08-14-fever-dream/"
 
 [[redirects]]
-from = "/posts/2026-06-18-humbe/index.html"
-to = "/posts/2026-06-18-humbe-old/"
-
-[[redirects]]
 from = "/posts/fashion/index.html"
 to = "/en/posts/fashion/"
 
@@ -1525,10 +1521,6 @@ to = "/en/posts/2024-04-11-form/"
 [[redirects]]
 from = "/posts/2024-03-30-chiara-oscuro/index.html"
 to = "/en/posts/2024-03-30-chiara-oscuro/"
-
-[[redirects]]
-from = "/posts/2026-06-22-humbe/index.html"
-to = "/posts/2026-06-18-humbe-old/"
 
 [[redirects]]
 from = "/introducing-six-n-five-the-visionary-world-of-ezequiel-pini/index.html"
