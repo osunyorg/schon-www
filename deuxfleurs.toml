@@ -216,7 +216,7 @@ to = "/en/posts/2023-12-14-sphere/"
 
 [[redirects]]
 from = "/posts/2023-10-19-wonder-woman/index.html"
-to = "/en/posts/2023-10-19-wonder-woman/"
+to = "/en/posts/2023-10-21-wonder-woman/"
 
 [[redirects]]
 from = "/posts/2024-08-08-girls-remember-dont-smile-walk-straight-look-tough/index.html"
@@ -552,7 +552,7 @@ to = "/en/posts/2023-07-06-waters-whisper/"
 
 [[redirects]]
 from = "/wonder-woman/index.html"
-to = "/en/posts/2023-10-19-wonder-woman/"
+to = "/en/posts/2023-10-21-wonder-woman/"
 
 [[redirects]]
 from = "/sleek-and-cold/index.html"
@@ -597,6 +597,10 @@ to = "/en/posts/2023-06-15-planet-huet/"
 [[redirects]]
 from = "/london-thunder/index.html"
 to = "/en/posts/2024-03-10-london-thunder/"
+
+[[redirects]]
+from = "/en/posts/2023-10-19-wonder-woman/index.html"
+to = "/en/posts/2023-10-21-wonder-woman/"
 
 [[redirects]]
 from = "/posts/2023-12-24-marmoris/index.html"
@@ -1681,6 +1685,10 @@ to = "/en/posts/2023-12-26-common-threads/"
 [[redirects]]
 from = "/posts/2023-10-24-alessandra-ambrosio-captured-elegance/index.html"
 to = "/en/posts/2023-10-24-alessandra-ambrosio-captured-elegance/"
+
+[[redirects]]
+from = "/en/posts/2026-12-19-wonder-woman/index.html"
+to = "/en/posts/2023-10-21-wonder-woman/"
 
 [[redirects]]
 from = "/posts/2024-05-27-am/index.html"
