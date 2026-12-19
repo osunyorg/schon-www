@@ -355,6 +355,10 @@ from = "/lagoon-gal/index.html"
 to = "/en/posts/2023-07-03-lagoon-gal/"
 
 [[redirects]]
+from = "/en/posts/2023-02-19-the-artling/index.html"
+to = "/en/posts/2023-03-23-the-artling/"
+
+[[redirects]]
 from = "/posts/2023-02-17-marco-schmidli/index.html"
 to = "/en/posts/2023-02-17-marco-schmidli/"
 
@@ -744,7 +748,7 @@ to = "/en/posts/2023-02-17-meta-reflection-lets-be-realistic/"
 
 [[redirects]]
 from = "/the-artling/index.html"
-to = "/en/posts/2023-02-19-the-artling/"
+to = "/en/posts/2023-03-23-the-artling/"
 
 [[redirects]]
 from = "/castell-son-claret/index.html"
@@ -1173,6 +1177,10 @@ to = "/en/posts/2024-04-19-baba-golden-woman/"
 [[redirects]]
 from = "/flow/index.html"
 to = "/en/posts/2023-10-27-flow/"
+
+[[redirects]]
+from = "/en/posts/2026-12-19-the-artling/index.html"
+to = "/en/posts/2023-03-23-the-artling/"
 
 [[redirects]]
 from = "/posts/2024-09-05-never-ending-summer/index.html"
@@ -1760,7 +1768,7 @@ to = "/en/posts/2023-02-09-momentx/"
 
 [[redirects]]
 from = "/posts/2023-02-19-the-artling/index.html"
-to = "/en/posts/2023-02-19-the-artling/"
+to = "/en/posts/2023-03-23-the-artling/"
 
 [[redirects]]
 from = "/team/laura-knoops/index.html"
