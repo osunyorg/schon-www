@@ -1,0 +1,29 @@
+header#document-header .primary-menu
+    .burger-menu
+        &__button
+            margin-left: $spacing-5
+            span.button-title
+                @include meta
+                text-transform: lowercase
+            span:last-child
+                width: pxToRem(18)
+                height: pxToRem(8)
+                border-top: 2px solid #000
+                border-bottom: 2px solid #000
+                margin-left: pxToRem(10)
+                &::before
+                    display: none
+        &__main
+            > ul > li > a
+                @include h2
+                display: inline-block
+                padding-top: $spacing-2
+                padding-bottom: $spacing-2
+                text-decoration: none
+                font-size: pxToRem(55)
+                line-height: pxToRem(56)
+                letter-spacing: $body-letter-spacing
+                &:not([aria-expanded="true"])
+                    opacity: 0.55
+                &[aria-expanded="true"]
+                    opacity: 1
