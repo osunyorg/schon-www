@@ -41,3 +41,8 @@ params:
           mobile:   400
           tablet:   800
           desktop:  2800
+        layouts:
+          large:
+            desktop: 1860
+          grid:
+            desktop: 915

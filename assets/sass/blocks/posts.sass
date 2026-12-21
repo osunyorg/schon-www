@@ -90,7 +90,7 @@
                 .posts
                     @include grid(2)
                     
-        &.posts-quantity-4
+        &.posts-quantity-4:not(.block-class-horizontal-alternation)
             .post
                 [itemprop="abstract"]
                     @include small
@@ -114,6 +114,17 @@
                         margin-top: $spacing-3
                         padding-top: $spacing-3
                         border-top: 1px solid var(--color-text)
+
+        &.block-class-horizontal-alternation
+            @include media-breakpoint-up(desktop)
+                .posts
+                    @include grid(4)
+                    > li:nth-child(even)
+                        margin-top: space(23)
+                .post
+                    .media
+                        img
+                            aspect-ratio: unset
 
     &.block-class-dark-background
         .block-content
