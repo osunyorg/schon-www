@@ -1,0 +1,15 @@
+.block-links
+    &.block-class-magazines
+        .links
+            @include in-page-without-sidebar
+                @include grid(9, desktop)
+        li
+            a::after
+                content: none
+            p
+                color: var(--color-text-alt)
+                b
+                    color: var(--color-text)
+            .media
+                img
+                    aspect-ratio: 149/193
