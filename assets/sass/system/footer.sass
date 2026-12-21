@@ -1,5 +1,5 @@
 footer#document-footer
-
+    text-transform: lowercase
     .container
         &:first-child
             p
@@ -34,6 +34,20 @@ footer#document-footer
             > span, 
             > a 
                 color: $color-text-alt-light
+            > a
+                text-transform: lowercase
+        .footer-i18n
+            display: none
+        .footer-i18n--inline
+            &, ul
+                display: flex
+                gap: $spacing-1
+                li + li
+                    margin-top: 0
+                span
+                    text-decoration: underline
+                    text-underline-offset: 2px
+                    text-decoration-thickness: 1px
 
     @include media-breakpoint-up(desktop)
         .container:first-child
@@ -53,9 +67,15 @@ footer#document-footer
                 margin-top: 0
 
         .footer-legals
-            &, ul
-                width: 100%
-            .footer-i18n
-                margin-left: auto
-                margin-top: 0
-                min-width: unset
+            align-items: baseline
+            display: flex
+            flex-wrap: wrap
+            justify-content: space-between
+            width: 100%
+
+    @include media-breakpoint-down(desktop)
+        .container:last-child
+            padding-top: 0
+
+        .footer-i18n--inline
+            margin-top: var(--grid-gutter)

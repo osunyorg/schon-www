@@ -9,7 +9,7 @@ breadcrumb_title: >-
 url: "/en/"
 slug: ""
 date: 2025-03-11T12:20:09+01:00
-lastmod: 2026-12-14T16:59:52+01:00
+lastmod: 2026-12-21T11:12:09+01:00
 meta:
   hugo:
     permalink: "/en/"
@@ -18,7 +18,7 @@ meta:
     slug: ""
   dates:
     created_at: 2025-03-11T12:20:09+01:00
-    updated_at: 2026-12-14T16:59:52+01:00
+    updated_at: 2026-12-21T11:12:09+01:00
     published_at: 2025-03-11T12:20:09+01:00
 search:
   id: "ce5742f7-8d16-4c0f-a45c-7e38d8da707c"
@@ -29,7 +29,8 @@ search:
   title: >-
     Home
 
-
+  body: >-
+    <p>spotlights  <br> editor’s picks.  <br> the print issues.   <br>  </p>  <p>N°18  magical shop → <br>#</p>  <p>N°17  the peak shop → <br>#</p>  <p>N°16  mind your body shop → <br>#</p>  <p>N°15  momentum shop → <br>#</p>  <p>N°14  golden hour shop → <br>#</p>
 
 breadcrumbs:
   - title: >-
@@ -38,7 +39,7 @@ breadcrumbs:
 design:
   full_width: true
   toc:
-    present: false
+    present: true
     offcanvas: true
 
 
@@ -98,7 +99,7 @@ header_cta:
 
 
 contents_reading_time:
-  seconds: 0
+  seconds: 8
   text: >-
     less than a minute
 contents:
@@ -113,9 +114,42 @@ contents:
       active: false
 
     data:
+      mode: selection
+      layout: large
+      options:
+        author: false
+        categories: true
+        date: false
+        image: true
+        reading_time: false
+        subtitle: true
+        summary: true
+
+      posts:
+        - permalink: "/en/posts/2024-08-14-fever-dream/"
+          path: "/posts/2024/2024-08-14-fever-dream"
+          slug: "fever-dream"
+          file: "content/en/posts/2024/2024-08-14-fever-dream.html"
+          name: >-
+            fever dream
+
+      quantity: 1
+
+
+  - kind: block
+    template: posts
+
+
+    ranks:
+      base: 2
+      children: 2
+    top:
+      active: false
+
+    data:
       mode: category
       category: "fashion"
-      layout: large
+      layout: grid
       options:
         author: false
         categories: true
@@ -126,18 +160,6 @@ contents:
         summary: true
 
       posts:
-        - permalink: "/en/posts/2026-12-14-sunset-serenade/"
-          path: "/posts/2026/2026-12-14-sunset-serenade"
-          slug: "sunset-serenade"
-          file: "content/en/posts/2026/2026-12-14-sunset-serenade.html"
-          name: >-
-            sunset serenade
-        - permalink: "/en/posts/2026-12-14-artycapucines-x-keith-haring/"
-          path: "/posts/2026/2026-12-14-artycapucines-x-keith-haring"
-          slug: "artycapucines-x-keith-haring"
-          file: "content/en/posts/2026/2026-12-14-artycapucines-x-keith-haring.html"
-          name: >-
-            artycapucines x keith haring
         - permalink: "/en/posts/2026-12-14-paul-forman/"
           path: "/posts/2026/2026-12-14-paul-forman"
           slug: "paul-forman"
@@ -150,8 +172,40 @@ contents:
           file: "content/en/posts/2026/2026-12-08-supernova.html"
           name: >-
             supernova
+        - permalink: "/en/posts/2026-12-05-artycapucines-x-keith-haring/"
+          path: "/posts/2026/2026-12-05-artycapucines-x-keith-haring"
+          slug: "artycapucines-x-keith-haring"
+          file: "content/en/posts/2026/2026-12-05-artycapucines-x-keith-haring.html"
+          name: >-
+            artycapucines x keith haring
+        - permalink: "/en/posts/2026-06-19-humbe/"
+          path: "/posts/2026/2026-06-19-humbe"
+          slug: "humbe"
+          file: "content/en/posts/2026/2026-06-19-humbe.html"
+          name: >-
+            HUMBE
 
       quantity: 4
+
+
+  - kind: block
+    template: title
+    title: >-
+      spotlights
+    slug: >-
+      spotlights
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          spotlights
+        heading: 2
+
+    data:
+      layout: classic
 
 
   - kind: block
@@ -159,8 +213,8 @@ contents:
 
 
     ranks:
-      base: 2
-      children: 2
+      base: 3
+      children: 3
     top:
       active: false
 
@@ -184,20 +238,14 @@ contents:
           file: "content/en/posts/2026/2026-12-07-weleda.html"
           name: >-
             weleda
-        - permalink: "/en/posts/2023-05-03-colorburn/"
-          path: "/posts/2023/2023-05-03-colorburn"
-          slug: "colorburn"
-          file: "content/en/posts/2023/2023-05-03-colorburn.html"
+        - permalink: "/en/posts/2024-10-22-inner-bloom/"
+          path: "/posts/2024/2024-10-22-inner-bloom"
+          slug: "inner-bloom"
+          file: "content/en/posts/2024/2024-10-22-inner-bloom.html"
           name: >-
-            Colorburn
-        - permalink: "/en/posts/2023-04-13-color-ecstasy/"
-          path: "/posts/2023/2023-04-13-color-ecstasy"
-          slug: "color-ecstasy"
-          file: "content/en/posts/2023/2023-04-13-color-ecstasy.html"
-          name: >-
-            color ecstasy
+            inner bloom
 
-      quantity: 3
+      quantity: 2
 
 
   - kind: block
@@ -205,19 +253,72 @@ contents:
 
 
     ranks:
-      base: 2
-      children: 2
+      base: 3
+      children: 3
+    top:
+      active: false
+
+    data:
+      mode: category
+      category: "beauty"
+      layout: grid
+      options:
+        author: true
+        categories: true
+        date: true
+        image: true
+        reading_time: false
+        subtitle: true
+        summary: true
+
+      posts:
+        - permalink: "/en/posts/2026-12-07-weleda/"
+          path: "/posts/2026/2026-12-07-weleda"
+          slug: "weleda"
+          file: "content/en/posts/2026/2026-12-07-weleda.html"
+          name: >-
+            weleda
+        - permalink: "/en/posts/2024-10-22-inner-bloom/"
+          path: "/posts/2024/2024-10-22-inner-bloom"
+          slug: "inner-bloom"
+          file: "content/en/posts/2024/2024-10-22-inner-bloom.html"
+          name: >-
+            inner bloom
+        - permalink: "/en/posts/2024-09-12-beauty-building/"
+          path: "/posts/2024/2024-09-12-beauty-building"
+          slug: "beauty-building"
+          file: "content/en/posts/2024/2024-09-12-beauty-building.html"
+          name: >-
+            beauty building
+        - permalink: "/en/posts/2024-06-15-neo-modern-breath/"
+          path: "/posts/2024/2024-06-15-neo-modern-breath"
+          slug: "neo-modern-breath"
+          file: "content/en/posts/2024/2024-06-15-neo-modern-breath.html"
+          name: >-
+            neo modern breath
+
+      quantity: 4
+
+
+  - kind: block
+    template: posts
+
+
+    ranks:
+      base: 3
+      children: 3
+    html_class: "block-class-dark-background"
     top:
       active: false
 
     data:
       mode: category
       category: "unique-travel"
-      layout: grid
+      layout: large
       options:
         author: false
         categories: true
-        date: true
+        date: false
         image: true
         reading_time: false
         subtitle: true
@@ -230,14 +331,28 @@ contents:
           file: "content/en/posts/2026/2026-12-11-severins-lech.html"
           name: >-
             Severin*s – The Alpine Retreat
-        - permalink: "/en/posts/2026-11-03-lanserhof-sylt/"
-          path: "/posts/2026/2026-11-03-lanserhof-sylt"
-          slug: "lanserhof-sylt"
-          file: "content/en/posts/2026/2026-11-03-lanserhof-sylt.html"
-          name: >-
-            Lanserhof Sylt
 
-      quantity: 2
+      quantity: 1
+
+
+  - kind: block
+    template: title
+    title: >-
+      editor’s picks.
+    slug: >-
+      editor-s-picks
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          editor’s picks.
+        heading: 2
+
+    data:
+      layout: classic
 
 
   - kind: block
@@ -245,8 +360,8 @@ contents:
 
 
     ranks:
-      base: 2
-      children: 2
+      base: 3
+      children: 3
     top:
       active: false
 
@@ -276,8 +391,187 @@ contents:
           file: "content/en/posts/2026/2026-12-08-supernova.html"
           name: >-
             supernova
+        - permalink: "/en/posts/2023-08-18-claudia-rafael-painting-with-code/"
+          path: "/posts/2023/2023-08-18-claudia-rafael-painting-with-code"
+          slug: "claudia-rafael-painting-with-code"
+          file: "content/en/posts/2023/2023-08-18-claudia-rafael-painting-with-code.html"
+          name: >-
+            claudia rafael
+        - permalink: "/en/posts/2023-08-08-the-future-of-mental-health-in-the-metaverse-with-krista-kim/"
+          path: "/posts/2023/2023-08-08-the-future-of-mental-health-in-the-metaverse-with-krista-kim"
+          slug: "the-future-of-mental-health-in-the-metaverse-with-krista-kim"
+          file: "content/en/posts/2023/2023-08-08-the-future-of-mental-health-in-the-metaverse-with-krista-kim.html"
+          name: >-
+            the future of mental health in the metaverse
 
-      quantity: 2
+      quantity: 4
+
+
+  - kind: block
+    template: categories
+
+
+    ranks:
+      base: 3
+      children: 3
+    top:
+      active: false
+
+    data:
+      layout: grid
+
+      options:
+        count: true
+        image: true
+        summary: true
+
+      category_kind: posts
+      taxonomy_id: 
+      categories:
+        - permalink: "/en/posts/fashion/"
+          path: "/posts_categories/fashion"
+          slug: "fashion"
+          file: "content/en/posts_categories/fashion/_index.html"
+          name: "Style"
+          count: 45
+        - permalink: "/en/posts/beauty/"
+          path: "/posts_categories/beauty"
+          slug: "beauty"
+          file: "content/en/posts_categories/beauty/_index.html"
+          name: "Beauty"
+          count: 9
+        - permalink: "/en/posts/longevity/"
+          path: "/posts_categories/longevity"
+          slug: "longevity"
+          file: "content/en/posts_categories/longevity/_index.html"
+          name: "Longevity"
+          count: 3
+        - permalink: "/en/posts/unique-travel/"
+          path: "/posts_categories/unique-travel"
+          slug: "unique-travel"
+          file: "content/en/posts_categories/unique-travel/_index.html"
+          name: "Unique Travel"
+          count: 2
+        - permalink: "/en/posts/culture/"
+          path: "/posts_categories/culture"
+          slug: "culture"
+          file: "content/en/posts_categories/culture/_index.html"
+          name: "Culture"
+          count: 4
+        - permalink: "/en/posts/impact/"
+          path: "/posts_categories/impact"
+          slug: "impact"
+          file: "content/en/posts_categories/impact/_index.html"
+          name: "Impact"
+          count: 2
+        - permalink: "/en/posts/digital-revolution/"
+          path: "/posts_categories/digital-revolution"
+          slug: "digital-revolution"
+          file: "content/en/posts_categories/digital-revolution/_index.html"
+          name: "Digital revolution"
+          count: 4
+        - permalink: "/en/posts/fab-collab/"
+          path: "/posts_categories/fab-collab"
+          slug: "fab-collab"
+          file: "content/en/posts_categories/fab-collab/_index.html"
+          name: "Fab Collab [to discuss]"
+          count: 1
+        - permalink: "/en/posts/on-the-cover/"
+          path: "/posts_categories/on-the-cover"
+          slug: "on-the-cover"
+          file: "content/en/posts_categories/on-the-cover/_index.html"
+          name: "On the cover [to discuss]"
+          count: 10
+        - permalink: "/en/posts/spotlight/"
+          path: "/posts_categories/spotlight"
+          slug: "spotlight"
+          file: "content/en/posts_categories/spotlight/_index.html"
+          name: "Spotlight [to discuss]"
+          count: 1
+
+
+  - kind: block
+    template: title
+    title: >-
+      the print issues.
+    slug: >-
+      the-print-issues
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          the print issues.
+        heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: links
+
+
+    ranks:
+      base: 3
+    html_class: "block-class-magazines"
+    top:
+      active: false
+
+    data:
+
+      layout: grid
+      options:
+        icons: false
+
+      links:
+        - 
+
+          description: >-
+            <p><b>N°18</b> magical<br>shop →</p>
+          url: >-
+            #
+          external: true
+          image:
+            id: "c7eb3f37-acae-4a1e-8205-c79a9c0bca61"
+        - 
+
+          description: >-
+            <p><b>N°17</b> the peak<br>shop →</p>
+          url: >-
+            #
+          external: true
+          image:
+            id: "3e7659bd-f926-4e8c-84f1-bf24cc265ca2"
+        - 
+
+          description: >-
+            <p><b>N°16 </b>mind your body<br>shop →</p>
+          url: >-
+            #
+          external: true
+          image:
+            id: "0eb324cc-62be-4dcb-9902-d04dc9ede6a5"
+        - 
+
+          description: >-
+            <p><b>N°15</b> momentum<br>shop →</p>
+          url: >-
+            #
+          external: true
+          image:
+            id: "b6187aa3-92dd-4991-bce5-da644e81140e"
+        - 
+
+          description: >-
+            <p><b>N°14</b> golden hour<br>shop →</p>
+          url: >-
+            #
+          external: true
+          image:
+            id: "c4dc68c7-4829-45f5-bb38-87265fe7aebd"
 
 
 
