@@ -3,11 +3,13 @@ title: About menu
 items:
 - title: About us
   slug: about-us
-  target: ''
-  kind: blank
+  target: "/en/about/"
+  kind: page
   new_tab: false
   children: []
   descendants_targets: []
+  path: "/pages/about"
+  file: content/en/pages/about/_index.html
 - title: Advertise with us
   slug: advertise-with-us
   target: ''
