@@ -9,7 +9,7 @@ breadcrumb_title: >-
 url: "/en/"
 slug: ""
 date: 2025-03-11T12:20:09+01:00
-lastmod: 2026-12-14T16:59:52+01:00
+lastmod: 2026-12-21T10:53:35+01:00
 meta:
   hugo:
     permalink: "/en/"
@@ -18,7 +18,7 @@ meta:
     slug: ""
   dates:
     created_at: 2025-03-11T12:20:09+01:00
-    updated_at: 2026-12-14T16:59:52+01:00
+    updated_at: 2026-12-21T10:53:35+01:00
     published_at: 2025-03-11T12:20:09+01:00
 search:
   id: "ce5742f7-8d16-4c0f-a45c-7e38d8da707c"
@@ -29,7 +29,8 @@ search:
   title: >-
     Home
 
-
+  body: >-
+    <p>spotlights  <br> editor’s picks.  <br> the print issues.   <br>  </p>  <p>N°18  magical shop → <br>#</p>  <p>N°17  the peak shop → <br>#</p>
 
 breadcrumbs:
   - title: >-
@@ -38,7 +39,7 @@ breadcrumbs:
 design:
   full_width: true
   toc:
-    present: false
+    present: true
     offcanvas: true
 
 
@@ -98,10 +99,43 @@ header_cta:
 
 
 contents_reading_time:
-  seconds: 0
+  seconds: 4
   text: >-
     less than a minute
 contents:
+  - kind: block
+    template: posts
+
+
+    ranks:
+      base: 2
+      children: 2
+    top:
+      active: false
+
+    data:
+      mode: selection
+      layout: large
+      options:
+        author: false
+        categories: true
+        date: false
+        image: true
+        reading_time: false
+        subtitle: true
+        summary: true
+
+      posts:
+        - permalink: "/en/posts/2024-08-14-fever-dream/"
+          path: "/posts/2024/2024-08-14-fever-dream"
+          slug: "fever-dream"
+          file: "content/en/posts/2024/2024-08-14-fever-dream.html"
+          name: >-
+            fever dream
+
+      quantity: 1
+
+
   - kind: block
     template: posts
 
@@ -155,12 +189,32 @@ contents:
 
 
   - kind: block
+    template: title
+    title: >-
+      spotlights
+    slug: >-
+      spotlights
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          spotlights
+        heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
     template: posts
 
 
     ranks:
-      base: 2
-      children: 2
+      base: 3
+      children: 3
     top:
       active: false
 
@@ -211,8 +265,8 @@ contents:
 
 
     ranks:
-      base: 2
-      children: 2
+      base: 3
+      children: 3
     top:
       active: false
 
@@ -247,12 +301,32 @@ contents:
 
 
   - kind: block
+    template: title
+    title: >-
+      editor’s picks.
+    slug: >-
+      editor-s-picks
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          editor’s picks.
+        heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
     template: posts
 
 
     ranks:
-      base: 2
-      children: 2
+      base: 3
+      children: 3
     top:
       active: false
 
@@ -296,6 +370,145 @@ contents:
             the future of mental health in the metaverse
 
       quantity: 4
+
+
+  - kind: block
+    template: categories
+
+
+    ranks:
+      base: 3
+      children: 3
+    top:
+      active: false
+
+    data:
+      layout: grid
+
+      options:
+        count: true
+        image: true
+        summary: true
+
+      category_kind: posts
+      taxonomy_id: 
+      categories:
+        - permalink: "/en/posts/fashion/"
+          path: "/posts_categories/fashion"
+          slug: "fashion"
+          file: "content/en/posts_categories/fashion/_index.html"
+          name: "Style"
+          count: 45
+        - permalink: "/en/posts/beauty/"
+          path: "/posts_categories/beauty"
+          slug: "beauty"
+          file: "content/en/posts_categories/beauty/_index.html"
+          name: "Beauty"
+          count: 9
+        - permalink: "/en/posts/longevity/"
+          path: "/posts_categories/longevity"
+          slug: "longevity"
+          file: "content/en/posts_categories/longevity/_index.html"
+          name: "Longevity"
+          count: 3
+        - permalink: "/en/posts/unique-travel/"
+          path: "/posts_categories/unique-travel"
+          slug: "unique-travel"
+          file: "content/en/posts_categories/unique-travel/_index.html"
+          name: "Unique Travel"
+          count: 2
+        - permalink: "/en/posts/culture/"
+          path: "/posts_categories/culture"
+          slug: "culture"
+          file: "content/en/posts_categories/culture/_index.html"
+          name: "Culture"
+          count: 4
+        - permalink: "/en/posts/impact/"
+          path: "/posts_categories/impact"
+          slug: "impact"
+          file: "content/en/posts_categories/impact/_index.html"
+          name: "Impact"
+          count: 2
+        - permalink: "/en/posts/digital-revolution/"
+          path: "/posts_categories/digital-revolution"
+          slug: "digital-revolution"
+          file: "content/en/posts_categories/digital-revolution/_index.html"
+          name: "Digital revolution"
+          count: 4
+        - permalink: "/en/posts/fab-collab/"
+          path: "/posts_categories/fab-collab"
+          slug: "fab-collab"
+          file: "content/en/posts_categories/fab-collab/_index.html"
+          name: "Fab Collab [to discuss]"
+          count: 1
+        - permalink: "/en/posts/on-the-cover/"
+          path: "/posts_categories/on-the-cover"
+          slug: "on-the-cover"
+          file: "content/en/posts_categories/on-the-cover/_index.html"
+          name: "On the cover [to discuss]"
+          count: 10
+        - permalink: "/en/posts/spotlight/"
+          path: "/posts_categories/spotlight"
+          slug: "spotlight"
+          file: "content/en/posts_categories/spotlight/_index.html"
+          name: "Spotlight [to discuss]"
+          count: 1
+
+
+  - kind: block
+    template: title
+    title: >-
+      the print issues.
+    slug: >-
+      the-print-issues
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          the print issues.
+        heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: links
+
+
+    ranks:
+      base: 3
+    top:
+      active: false
+
+    data:
+
+      layout: grid
+      options:
+        icons: false
+
+      links:
+        - 
+
+          description: >-
+            <p><b>N°18</b> magical<br>shop →</p>
+          url: >-
+            #
+          external: true
+          image:
+            id: "c7eb3f37-acae-4a1e-8205-c79a9c0bca61"
+        - 
+
+          description: >-
+            <p><b>N°17</b> the peak<br>shop →</p>
+          url: >-
+            #
+          external: true
+          image:
+            id: "3e7659bd-f926-4e8c-84f1-bf24cc265ca2"
 
 
 
