@@ -13,7 +13,7 @@
       {{ end }}
       {{ if not (eq $language site.Language) }}
         <li>
-          <a href="{{ $url }}" lang="{{ $language }}" hreflang="{{ $language }}">
+          <a href="{{ $url }}" lang="{{ $language }}" hreflang="{{ $language }}" title="{{ $language.Label }}">
             {{- $language.Name -}}
           </a>
         </li>

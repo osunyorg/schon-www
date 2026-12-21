@@ -1,0 +1,28 @@
+{{ $class := "block" }}
+
+{{ $class = printf "%s block-%s" $class .template }}
+
+{{ if .title }}
+  {{ $class = printf "%s block-titled" $class }}
+{{ end }}
+
+{{ if .top.description }}
+  {{ $class = printf "%s with-description" $class }}
+{{ end }}
+
+{{ if .data.layout }}
+  {{ $class = printf "%s block-%s--%s" $class .template .data.layout }}
+{{ end }}
+
+{{ range $key, $value := .data.options }}
+  {{ $class = printf "%s block--option-%s-%v" $class $key $value }}
+{{ end }}
+
+{{ if .html_class }}
+  {{ $class = printf "%s %s" $class .html_class }}
+{{ end }}
+
+{{ $items_quantity := cast.ToString (int .data.quantity) }}
+{{ $class = printf "%s %s-quantity-%s" $class .template $items_quantity }}
+
+{{ return $class }}
