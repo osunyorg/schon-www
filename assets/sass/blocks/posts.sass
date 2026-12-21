@@ -1,0 +1,22 @@
+.block-posts
+    article
+        .post-content
+            display: flex
+            flex-direction: column
+        .post-subtitle
+            color: inherit
+            font-weight: 100 !important
+        .post-categories
+            order: -2
+            a
+                @include small
+                color: inherit
+                font-weight: 400
+                text-transform: uppercase
+                text-decoration: none
+
+    &.block-class-dark-background
+        .block-content
+            background: var(--color-text)
+            color: var(--color-background)
+            padding: var(--grid-gutter)
