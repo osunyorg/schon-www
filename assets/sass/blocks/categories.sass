@@ -1,0 +1,25 @@
+.block-categories
+    &.block-class-with-background-image
+        background: 
+            image: url('/assets/images/categories.jpeg')
+            position: center
+            size: cover
+        padding: space(25)
+        .categories
+            align-items: center
+            display: flex
+            flex-direction: column
+            text-align: center
+        .category-item
+            h3
+                @include h3
+            a
+                color: var(--color-background)
+                &::after
+                    content: none !important
+
+        @include media-breakpoint-down(desktop)
+            padding: space(10)
+            .categories
+                li + li
+                    margin-top: $spacing-2
