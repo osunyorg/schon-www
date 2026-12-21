@@ -106,6 +106,13 @@
                         + li:not(:first-child)
                             border-left: 1px solid var(--color-text)
 
+            @include media-breakpoint-down(desktop)
+                .posts
+                    > li + li
+                        margin-top: $spacing-3
+                        padding-top: $spacing-3
+                        border-top: 1px solid var(--color-text)
+
     &.block-class-dark-background
         .block-content
             background: var(--color-text)
