@@ -1,0 +1,26 @@
+.block-features
+    &.block-class-with-count
+        .features
+            --color-border: var(--color-text)
+            counter-reset: item
+            .feature
+                &-content
+                    flex-wrap: wrap
+                    row-gap: $spacing-1 !important
+                    &::before
+                        @include h5
+                        content: counters(item, ".", decimal-leading-zero)
+                        counter-increment: item
+                        width: columns(1)
+                    .name
+                        @include h5
+
+            @include media-breakpoint-up(desktop)
+                .feature-description
+                    margin-left: offset(1) !important
+                    width: 100% !important
+
+            @include in-page-with-sidebar
+                .feature
+                    .name
+                        width: columns(5) !important
