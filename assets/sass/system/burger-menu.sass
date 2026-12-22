@@ -1,5 +1,7 @@
 header#document-header .primary-menu
     .burger-menu
+        --burger-menu-main-background: var(--color-text)
+        --burger-menu-submenu-background: var(--color-background)
         &__button
             margin-left: $spacing-5
             span.button-title
@@ -14,6 +16,7 @@ header#document-header .primary-menu
                 &::before
                     display: none
         &__main
+            color: var(--color-background)
             > ul > li > a
                 @include h2
                 display: inline-block
