@@ -1,6 +1,13 @@
 .hero
+    .hero-text
+        h1
+            span
+                @include h3
+                color: inherit
+
     @include media-breakpoint-up(desktop)
         .content
             padding-top: space(14)
             .hero-text
                 margin-top: 0
+    
