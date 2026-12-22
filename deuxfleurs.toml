@@ -587,6 +587,10 @@ from = "/luminous/index.html"
 to = "/en/posts/2024-07-15-luminous/"
 
 [[redirects]]
+from = "/it/actualites/svizzera/index.html"
+to = "/it/actualites/unique-travel/svizzera/"
+
+[[redirects]]
 from = "/posts/2023-07-12-s-o-s/index.html"
 to = "/en/posts/2023-07-12-s-o-s/"
 
@@ -617,6 +621,10 @@ to = "/en/posts/2023-12-24-marmoris/"
 [[redirects]]
 from = "/posts/2024-06-15-kat-graham-shades-of-kat/index.html"
 to = "/en/posts/2024-06-15-kat-graham-shades-of-kat/"
+
+[[redirects]]
+from = "/en/posts/impact/social-impact/index.html"
+to = "/en/posts/impact/social/"
 
 [[redirects]]
 from = "/posts/2024-03-12-work-hard-play-hard/index.html"
@@ -785,6 +793,10 @@ to = "/en/posts/2023-10-19-flashing-lights/"
 [[redirects]]
 from = "/pink-me-im-dreaming/index.html"
 to = "/en/posts/2023-08-01-pink-me-im-dreaming/"
+
+[[redirects]]
+from = "/en/posts/culture/arts/index.html"
+to = "/en/posts/culture/art/"
 
 [[redirects]]
 from = "/team/frank-herbrand/posts/index.html"
@@ -1143,6 +1155,10 @@ from = "/posts/2023-04-12-a-brazilian-tale/index.html"
 to = "/en/posts/2023-04-12-a-brazilian-tale/"
 
 [[redirects]]
+from = "/fr/actualites/suisse/index.html"
+to = "/fr/actualites/unique-travel/suisse/"
+
+[[redirects]]
 from = "/posts/2023-04-24-cara/index.html"
 to = "/en/posts/2023-04-24-cara/"
 
@@ -1161,6 +1177,10 @@ to = "/en/posts/2024-07-05-autoportrait-of-a-muse/"
 [[redirects]]
 from = "/aeschne/index.html"
 to = "/en/posts/2023-05-22-aeschne/"
+
+[[redirects]]
+from = "/de/actualites/schweiz/index.html"
+to = "/de/actualites/unique-travel/schweiz/"
 
 [[redirects]]
 from = "/davide-corona/index.html"
@@ -1313,6 +1333,10 @@ to = "/en/posts/2023-12-23-wet/"
 [[redirects]]
 from = "/posts/2023-05-19-to-become/index.html"
 to = "/en/posts/2023-05-19-to-become/"
+
+[[redirects]]
+from = "/en/posts/unique-travel/hotels/index.html"
+to = "/en/posts/unique-travel/switzerland/"
 
 [[redirects]]
 from = "/posts/2023-07-03-lagoon-gal/index.html"
@@ -1511,6 +1535,10 @@ from = "/meta-get-ready-what-is-web3/index.html"
 to = "/en/posts/2023-02-18-meta-get-ready-what-is-web3/"
 
 [[redirects]]
+from = "/it/actualites/switzerland/index.html"
+to = "/it/actualites/unique-travel/svizzera/"
+
+[[redirects]]
 from = "/together/index.html"
 to = "/en/posts/2023-05-23-together/"
 
@@ -1612,7 +1640,7 @@ to = "/en/posts/2023-02-03-journee-wwf-oceandetox-the-first-metaverse-for-a-good
 
 [[redirects]]
 from = "/posts/culture/arts/index.html"
-to = "/en/posts/culture/arts/"
+to = "/en/posts/culture/art/"
 
 [[redirects]]
 from = "/posts/2023-12-04-the-running-chef/index.html"
@@ -1879,6 +1907,10 @@ from = "/the-future-of-mental-health-in-the-metaverse-with-krista-kim/index.html
 to = "/en/posts/2023-08-08-the-future-of-mental-health-in-the-metaverse-with-krista-kim/"
 
 [[redirects]]
+from = "/it/actualites/culture/art/index.html"
+to = "/it/actualites/culture/arte/"
+
+[[redirects]]
 from = "/lionheart/index.html"
 to = "/en/posts/2023-02-16-lionheart/"
 
@@ -1949,6 +1981,10 @@ to = "/en/posts/2024-06-12-reviving-60s/"
 [[redirects]]
 from = "/posts/2023-02-16-dressx-metafashions-avatar/index.html"
 to = "/en/posts/2023-02-16-dressx-metafashions-avatar/"
+
+[[redirects]]
+from = "/en/posts/impact/social-and-environmental/index.html"
+to = "/en/posts/impact/social/"
 
 [[redirects]]
 from = "/it/actualites/impact/sustainability/index.html"
@@ -2053,6 +2089,10 @@ to = "/en/posts/2023-12-14-escape/"
 [[redirects]]
 from = "/posts/2023-11-24-communities-in-the-world-of-bits/index.html"
 to = "/en/posts/2023-11-24-communities-in-the-world-of-bits/"
+
+[[redirects]]
+from = "/en/posts/digital-revolution/technology/index.html"
+to = "/en/posts/digital-revolution/tech/"
 
 [[redirects]]
 from = "/posts/2024-06-12-time-dilation/index.html"
