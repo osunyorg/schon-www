@@ -587,6 +587,10 @@ from = "/luminous/index.html"
 to = "/en/posts/2024-07-15-luminous/"
 
 [[redirects]]
+from = "/it/actualites/svizzera/index.html"
+to = "/it/actualites/unique-travel/svizzera/"
+
+[[redirects]]
 from = "/posts/2023-07-12-s-o-s/index.html"
 to = "/en/posts/2023-07-12-s-o-s/"
 
@@ -619,6 +623,10 @@ from = "/posts/2024-06-15-kat-graham-shades-of-kat/index.html"
 to = "/en/posts/2024-06-15-kat-graham-shades-of-kat/"
 
 [[redirects]]
+from = "/en/posts/impact/social-impact/index.html"
+to = "/en/posts/impact/social/"
+
+[[redirects]]
 from = "/posts/2024-03-12-work-hard-play-hard/index.html"
 to = "/en/posts/2024-03-12-work-hard-play-hard/"
 
@@ -637,6 +645,10 @@ to = "/en/posts/2023-02-18-house-of-coco-interview-with-coco-rocha/"
 [[redirects]]
 from = "/posts/2024-02-18-a-visual-embodiment-of-the-muse-juliana-nalu/index.html"
 to = "/en/posts/2024-02-18-a-visual-embodiment-of-the-muse-juliana-nalu/"
+
+[[redirects]]
+from = "/de/actualites/watches/index.html"
+to = "/de/actualites/fashion/watches/"
 
 [[redirects]]
 from = "/thomas-anthony-olajide/index.html"
@@ -719,6 +731,10 @@ from = "/elle-macpherson-the-power-of-intuitive-living/index.html"
 to = "/en/posts/2024-01-09-elle-macpherson-the-power-of-intuitive-living/"
 
 [[redirects]]
+from = "/de/actualites/fashion-1/index.html"
+to = "/de/actualites/fashion/fashion-1/"
+
+[[redirects]]
 from = "/across-shameik-verse/index.html"
 to = "/en/posts/2023-06-27-across-shameik-verse/"
 
@@ -785,6 +801,14 @@ to = "/en/posts/2023-10-19-flashing-lights/"
 [[redirects]]
 from = "/pink-me-im-dreaming/index.html"
 to = "/en/posts/2023-08-01-pink-me-im-dreaming/"
+
+[[redirects]]
+from = "/en/posts/culture/arts/index.html"
+to = "/en/posts/culture/art/"
+
+[[redirects]]
+from = "/de/actualites/jewellery/index.html"
+to = "/de/actualites/fashion/jewellery/"
 
 [[redirects]]
 from = "/team/frank-herbrand/posts/index.html"
@@ -955,6 +979,10 @@ from = "/am/index.html"
 to = "/en/posts/2024-05-27-am/"
 
 [[redirects]]
+from = "/en/posts/fab-collab/index.html"
+to = "/en/posts/type/fab-collab/"
+
+[[redirects]]
 from = "/posts/2024-02-13-shades-of-women/index.html"
 to = "/en/posts/2024-02-13-shades-of-women/"
 
@@ -1123,6 +1151,10 @@ from = "/posts/2023-02-09-oramavr-medical-vr-training/index.html"
 to = "/en/posts/2023-02-09-oramavr-medical-vr-training/"
 
 [[redirects]]
+from = "/en/posts/spotlight/index.html"
+to = "/en/posts/type/spotlight/"
+
+[[redirects]]
 from = "/posts/unique-travel/index.html"
 to = "/en/posts/unique-travel/"
 
@@ -1143,6 +1175,10 @@ from = "/posts/2023-04-12-a-brazilian-tale/index.html"
 to = "/en/posts/2023-04-12-a-brazilian-tale/"
 
 [[redirects]]
+from = "/fr/actualites/suisse/index.html"
+to = "/fr/actualites/unique-travel/suisse/"
+
+[[redirects]]
 from = "/posts/2023-04-24-cara/index.html"
 to = "/en/posts/2023-04-24-cara/"
 
@@ -1161,6 +1197,10 @@ to = "/en/posts/2024-07-05-autoportrait-of-a-muse/"
 [[redirects]]
 from = "/aeschne/index.html"
 to = "/en/posts/2023-05-22-aeschne/"
+
+[[redirects]]
+from = "/de/actualites/schweiz/index.html"
+to = "/de/actualites/unique-travel/schweiz/"
 
 [[redirects]]
 from = "/davide-corona/index.html"
@@ -1268,7 +1308,7 @@ to = "/en/posts/2023-12-12-istituto-svizzero-klodin-erb/"
 
 [[redirects]]
 from = "/posts/spotlight/index.html"
-to = "/en/posts/spotlight/"
+to = "/en/posts/type/spotlight/"
 
 [[redirects]]
 from = "/posts/digital-revolution/index.html"
@@ -1315,6 +1355,10 @@ from = "/posts/2023-05-19-to-become/index.html"
 to = "/en/posts/2023-05-19-to-become/"
 
 [[redirects]]
+from = "/en/posts/unique-travel/hotels/index.html"
+to = "/en/posts/unique-travel/switzerland/"
+
+[[redirects]]
 from = "/posts/2023-07-03-lagoon-gal/index.html"
 to = "/en/posts/2023-07-03-lagoon-gal/"
 
@@ -1325,6 +1369,10 @@ to = "/en/posts/2023-07-13-summer-love-story/"
 [[redirects]]
 from = "/chiara-oscuro/index.html"
 to = "/en/posts/2024-03-30-chiara-oscuro/"
+
+[[redirects]]
+from = "/fr/actualites/watches/index.html"
+to = "/fr/actualites/fashion/watches/"
 
 [[redirects]]
 from = "/dark-lights/index.html"
@@ -1439,6 +1487,14 @@ from = "/posts/2024-02-15-precious-achiuwa/index.html"
 to = "/en/posts/2024-02-15-precious-achiuwa/"
 
 [[redirects]]
+from = "/it/actualites/watches/index.html"
+to = "/it/actualites/fashion/watches/"
+
+[[redirects]]
+from = "/it/actualites/jewellery/index.html"
+to = "/it/actualites/fashion/jewellery/"
+
+[[redirects]]
 from = "/posts/2023-05-30-dynamism-of-the-future/index.html"
 to = "/en/posts/2023-05-30-dynamism-of-the-future/"
 
@@ -1511,6 +1567,10 @@ from = "/meta-get-ready-what-is-web3/index.html"
 to = "/en/posts/2023-02-18-meta-get-ready-what-is-web3/"
 
 [[redirects]]
+from = "/it/actualites/switzerland/index.html"
+to = "/it/actualites/unique-travel/svizzera/"
+
+[[redirects]]
 from = "/together/index.html"
 to = "/en/posts/2023-05-23-together/"
 
@@ -1521,6 +1581,10 @@ to = "/en/posts/2024-04-11-form/"
 [[redirects]]
 from = "/posts/2024-03-30-chiara-oscuro/index.html"
 to = "/en/posts/2024-03-30-chiara-oscuro/"
+
+[[redirects]]
+from = "/de/actualites/impact/sustainability/index.html"
+to = "/de/actualites/impact/nachhaltigkeit/"
 
 [[redirects]]
 from = "/introducing-six-n-five-the-visionary-world-of-ezequiel-pini/index.html"
@@ -1608,7 +1672,7 @@ to = "/en/posts/2023-02-03-journee-wwf-oceandetox-the-first-metaverse-for-a-good
 
 [[redirects]]
 from = "/posts/culture/arts/index.html"
-to = "/en/posts/culture/arts/"
+to = "/en/posts/culture/art/"
 
 [[redirects]]
 from = "/posts/2023-12-04-the-running-chef/index.html"
@@ -1647,10 +1711,6 @@ from = "/fluxus/index.html"
 to = "/en/posts/2024-10-22-fluxus/"
 
 [[redirects]]
-from = "/posts/on-the-cover/index.html"
-to = "/en/posts/on-the-cover/"
-
-[[redirects]]
 from = "/posts/2023-02-18-meta-get-ready-what-is-the-metaverse/index.html"
 to = "/en/posts/2023-02-18-meta-get-ready-what-is-the-metaverse/"
 
@@ -1661,6 +1721,10 @@ to = "/en/posts/2023-05-23-together/"
 [[redirects]]
 from = "/fortune-teller/index.html"
 to = "/en/posts/2023-04-16-fortune-teller/"
+
+[[redirects]]
+from = "/fr/actualites/impact/sustainability/index.html"
+to = "/fr/actualites/impact/ecoresponsabilite/"
 
 [[redirects]]
 from = "/posts/2024-04-13-reverie/index.html"
@@ -1685,6 +1749,10 @@ to = "/en/posts/2026-11-03-lanserhof-sylt/"
 [[redirects]]
 from = "/indira-varma/index.html"
 to = "/en/posts/2023-12-24-indira-varma/"
+
+[[redirects]]
+from = "/fr/actualites/jewellery/index.html"
+to = "/fr/actualites/fashion/jewellery/"
 
 [[redirects]]
 from = "/posts/2024-07-01-lana/index.html"
@@ -1751,6 +1819,10 @@ from = "/im-persephone/index.html"
 to = "/en/posts/2024-08-17-im-persephone/"
 
 [[redirects]]
+from = "/de/actualites/talent-interviews/index.html"
+to = "/de/actualites/fashion/talent-interviews/"
+
+[[redirects]]
 from = "/cara/index.html"
 to = "/en/posts/2023-04-24-cara/"
 
@@ -1785,6 +1857,10 @@ to = "/en/posts/2024-10-22-reflected-illusions/"
 [[redirects]]
 from = "/enter-the-bath-house/index.html"
 to = "/en/posts/2023-07-18-enter-the-bath-house/"
+
+[[redirects]]
+from = "/fr/actualites/talent-interviews/index.html"
+to = "/fr/actualites/fashion/talent-interviews/"
 
 [[redirects]]
 from = "/sitemap/index.html"
@@ -1871,12 +1947,20 @@ from = "/the-future-of-mental-health-in-the-metaverse-with-krista-kim/index.html
 to = "/en/posts/2023-08-08-the-future-of-mental-health-in-the-metaverse-with-krista-kim/"
 
 [[redirects]]
+from = "/it/actualites/culture/art/index.html"
+to = "/it/actualites/culture/arte/"
+
+[[redirects]]
 from = "/lionheart/index.html"
 to = "/en/posts/2023-02-16-lionheart/"
 
 [[redirects]]
+from = "/it/actualites/fashion-1/index.html"
+to = "/it/actualites/fashion/fashion-1/"
+
+[[redirects]]
 from = "/posts/fab-collab/index.html"
-to = "/en/posts/fab-collab/"
+to = "/en/posts/type/fab-collab/"
 
 [[redirects]]
 from = "/flashing-lights/index.html"
@@ -1943,6 +2027,14 @@ from = "/posts/2023-02-16-dressx-metafashions-avatar/index.html"
 to = "/en/posts/2023-02-16-dressx-metafashions-avatar/"
 
 [[redirects]]
+from = "/en/posts/impact/social-and-environmental/index.html"
+to = "/en/posts/impact/social/"
+
+[[redirects]]
+from = "/it/actualites/impact/sustainability/index.html"
+to = "/it/actualites/impact/sostenibilita/"
+
+[[redirects]]
 from = "/posts/2023-11-21-decentralized-autonomous-organization-in-the-digital-realm-what-is-a-dao/index.html"
 to = "/en/posts/2023-11-21-decentralized-autonomous-organization-in-the-digital-realm-what-is-a-dao/"
 
@@ -1981,6 +2073,10 @@ to = "/en/posts/2023-02-16-nailzzz/"
 [[redirects]]
 from = "/dark-fantasy/index.html"
 to = "/en/posts/2024-08-17-dark-fantasy/"
+
+[[redirects]]
+from = "/it/actualites/talent-interviews/index.html"
+to = "/it/actualites/fashion/talent-interviews/"
 
 [[redirects]]
 from = "/abyss/index.html"
@@ -2041,6 +2137,14 @@ to = "/en/posts/2023-12-14-escape/"
 [[redirects]]
 from = "/posts/2023-11-24-communities-in-the-world-of-bits/index.html"
 to = "/en/posts/2023-11-24-communities-in-the-world-of-bits/"
+
+[[redirects]]
+from = "/en/posts/digital-revolution/technology/index.html"
+to = "/en/posts/digital-revolution/tech/"
+
+[[redirects]]
+from = "/fr/actualites/fashion-1/index.html"
+to = "/fr/actualites/fashion/fashion-1/"
 
 [[redirects]]
 from = "/posts/2024-06-12-time-dilation/index.html"
