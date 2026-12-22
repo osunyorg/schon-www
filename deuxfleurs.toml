@@ -195,10 +195,6 @@ from = "/posts/2024-10-17-infinity/index.html"
 to = "/en/posts/2024-10-17-infinity/"
 
 [[redirects]]
-from = "/journee-wwf-oceandetox-the-first-metaverse-for-a-good-cause/index.html"
-to = "/en/posts/2023-02-03-journee-wwf-oceandetox-the-first-metaverse-for-a-good-cause/"
-
-[[redirects]]
 from = "/venom/index.html"
 to = "/en/posts/2024-08-18-venom/"
 
@@ -1661,10 +1657,6 @@ to = "/en/posts/2023-11-16-brutalism/"
 [[redirects]]
 from = "/the-color-blue/index.html"
 to = "/en/posts/2023-05-11-the-color-blue/"
-
-[[redirects]]
-from = "/posts/2023-02-03-journee-wwf-oceandetox-the-first-metaverse-for-a-good-cause/index.html"
-to = "/en/posts/2023-02-03-journee-wwf-oceandetox-the-first-metaverse-for-a-good-cause/"
 
 [[redirects]]
 from = "/posts/culture/arts/index.html"
