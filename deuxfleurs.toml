@@ -1523,6 +1523,10 @@ from = "/posts/2024-03-30-chiara-oscuro/index.html"
 to = "/en/posts/2024-03-30-chiara-oscuro/"
 
 [[redirects]]
+from = "/de/actualites/impact/sustainability/index.html"
+to = "/de/actualites/impact/nachhaltigkeit/"
+
+[[redirects]]
 from = "/introducing-six-n-five-the-visionary-world-of-ezequiel-pini/index.html"
 to = "/en/posts/2023-08-03-introducing-six-n-five-the-visionary-world-of-ezequiel-pini/"
 
@@ -1661,6 +1665,10 @@ to = "/en/posts/2023-05-23-together/"
 [[redirects]]
 from = "/fortune-teller/index.html"
 to = "/en/posts/2023-04-16-fortune-teller/"
+
+[[redirects]]
+from = "/fr/actualites/impact/sustainability/index.html"
+to = "/fr/actualites/impact/ecoresponsabilite/"
 
 [[redirects]]
 from = "/posts/2024-04-13-reverie/index.html"
@@ -1941,6 +1949,10 @@ to = "/en/posts/2024-06-12-reviving-60s/"
 [[redirects]]
 from = "/posts/2023-02-16-dressx-metafashions-avatar/index.html"
 to = "/en/posts/2023-02-16-dressx-metafashions-avatar/"
+
+[[redirects]]
+from = "/it/actualites/impact/sustainability/index.html"
+to = "/it/actualites/impact/sostenibilita/"
 
 [[redirects]]
 from = "/posts/2023-11-21-decentralized-autonomous-organization-in-the-digital-realm-what-is-a-dao/index.html"
