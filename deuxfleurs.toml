@@ -127,10 +127,6 @@ from = "/kintsugi/index.html"
 to = "/en/posts/2024-08-17-kintsugi/"
 
 [[redirects]]
-from = "/posts/2024-07-13-seasonal-vexation/index.html"
-to = "/en/posts/2024-07-13-seasonal-vexation/"
-
-[[redirects]]
 from = "/savannah-mirage/index.html"
 to = "/en/posts/2023-02-07-savannah-mirage/"
 
@@ -2057,10 +2053,6 @@ to = "/posts/2026-06-21-ainfinitenot-an-ai-story-old/"
 [[redirects]]
 from = "/a-vertical-vogue/index.html"
 to = "/en/posts/2024-04-23-a-vertical-vogue/"
-
-[[redirects]]
-from = "/seasonal-vexation/index.html"
-to = "/en/posts/2024-07-13-seasonal-vexation/"
 
 [[redirects]]
 from = "/refik-anadol/index.html"
