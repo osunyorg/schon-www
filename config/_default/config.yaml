@@ -32,7 +32,6 @@ params:
         position: content
       meta:
         options:
-          share: false
           taxonomies: false
   home:
     head:
