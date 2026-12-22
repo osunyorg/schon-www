@@ -30,6 +30,16 @@ params:
     single:
       summary:
         position: content
+      meta:
+        options:
+          authors: false
+          dates: false
+          published_at: false
+          reading_time: true
+          share: false
+          taxonomies: false
+          updated_at: false
+          with_labels: false
   home:
     head:
       title: site

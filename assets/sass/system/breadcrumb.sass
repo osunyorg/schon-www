@@ -2,6 +2,12 @@
     margin-top: $spacing-5
     ol
         li
+            font-weight: bold
             a,
-            span 
-                font-weight: 100
+            span
+                text-transform: lowercase
+            &:not(:first-child)
+                padding-left: space()
+                &::before
+                    content: '/'
+                    padding-right: space()
