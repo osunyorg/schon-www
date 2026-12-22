@@ -22,7 +22,7 @@ params:
         options:
           with_labels: false
   breadcrumb:
-    position: after-hero
+    position: footer
   posts:
     index:
       layout: grid
