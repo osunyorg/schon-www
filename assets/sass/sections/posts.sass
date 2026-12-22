@@ -68,10 +68,9 @@
 .posts__section
     .posts--grid
         @include posts-with-border
-
     &.full-width
         .posts--grid
-            @include grid(4, $gap-x: 0)
+            @include grid(4, desktop, $gap-x: 0)
 
 .posts__page
     .hero

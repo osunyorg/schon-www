@@ -60,16 +60,22 @@
             .posts
                 @include posts-with-border
 
-        &.block-class-horizontal-alternation
-            @include media-breakpoint-up(desktop)
-                .posts
-                    @include grid(4)
-                    > li:nth-child(even)
-                        margin-top: space(23)
-                .post
-                    .media
-                        img
-                            aspect-ratio: unset
+    &--alternate
+        // TODO : @olivia use alternate layout
+        @include media-breakpoint-up(desktop)
+            .posts
+                @include grid(4)
+                width: auto !important
+                > li
+                    width: auto
+                > li:nth-child(odd)
+                    margin-top: 0 !important
+                > li:nth-child(even)
+                    margin-top: space(23) !important
+            .post
+                .media
+                    img
+                        aspect-ratio: unset
 
     &.block-class-dark-background
         .block-content
