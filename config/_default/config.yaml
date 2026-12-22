@@ -1,6 +1,7 @@
 theme:
   - osuny
   - osuny-plugin-burger-menu
+  - osuny-plugin-loading-images
 
 _merge: deep
 params:

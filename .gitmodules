@@ -4,3 +4,6 @@
 [submodule "themes/osuny-plugin-burger-menu"]
 	path = themes/osuny-plugin-burger-menu
 	url = git@github.com:osunyorg/osuny-plugin-burger-menu.git
+[submodule "themes/osuny-plugin-loading-images"]
+	path = themes/osuny-plugin-loading-images
+	url = git@github.com:osunyorg/osuny-plugin-loading-images.git
