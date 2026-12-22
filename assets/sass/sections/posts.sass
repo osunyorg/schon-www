@@ -4,15 +4,18 @@
         width: fit-content
     .post-subtitle
         display: inline
-        margin-left: space()
+        &::before
+            content: '. '
+            font-weight: bold
 
 @mixin posts-with-border
     margin: 0 var(--grid-gutter-negative)
     column-gap: 0
     > li
         padding: 0 var(--grid-gutter)
-        + li:not(:first-child)
-            border-left: 1px solid var(--color-text)
+        border-left: 1px solid var(--color-text)
+        &:nth-child(4n + 1)
+            border-left: none
     .post
         [itemprop="abstract"]
             @include small
@@ -52,6 +55,7 @@
             @include small
             color: inherit
 
+    &--alternate,
     &--grid
         hgroup
             @include inline-subtitle
@@ -66,10 +70,9 @@
 .posts__section
     .posts--grid
         @include posts-with-border
-
     &.full-width
         .posts--grid
-            @include grid(4, $gap-x: 0)
+            @include grid(4, desktop, $gap-x: 0)
 
 .posts__page
     .hero

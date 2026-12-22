@@ -1,5 +1,7 @@
 header#document-header .primary-menu
     .burger-menu
+        --burger-menu-main-background: var(--color-text)
+        --burger-menu-submenu-background: var(--color-background)
         &__button
             margin-left: $spacing-5
             span.button-title
@@ -14,16 +16,24 @@ header#document-header .primary-menu
                 &::before
                     display: none
         &__main
+            color: var(--color-background)
             > ul > li > a
-                @include h2
-                display: inline-block
-                padding-top: $spacing-2
-                padding-bottom: $spacing-2
                 text-decoration: none
                 font-size: pxToRem(55)
                 line-height: pxToRem(56)
                 letter-spacing: $body-letter-spacing
+                font-weight: 700
+                &::after
+                    content: '.'
                 &:not([aria-expanded="true"])
                     opacity: 0.55
                 &[aria-expanded="true"]
                     opacity: 1
+        &__submenu
+            > ul > li > a
+                text-decoration: none
+                font-size: pxToRem(40)
+                line-height: pxToRem(60)
+                letter-spacing: $body-letter-spacing
+                font-weight: 700
+                display: block
