@@ -4,7 +4,9 @@
         width: fit-content
     .post-subtitle
         display: inline
-        margin-left: space()
+        &::before
+            content: '. '
+            font-weight: bold
 
 @mixin posts-with-border
     margin: 0 var(--grid-gutter-negative)
