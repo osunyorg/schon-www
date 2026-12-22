@@ -2039,8 +2039,12 @@ from = "/set-chronicles/index.html"
 to = "/en/posts/2024-09-01-set-chronicles/"
 
 [[redirects]]
+from = "/posts/2026-06-21-ainfinitenot-an-ai-story-old/index.html"
+to = "/en/posts/2024-10-23-ainfinitenot-an-ai-story/"
+
+[[redirects]]
 from = "/posts/2026-06-21-ainfinitenot-an-ai-story/index.html"
-to = "/posts/2026-06-21-ainfinitenot-an-ai-story-old/"
+to = "/en/posts/2024-10-23-ainfinitenot-an-ai-story/"
 
 [[redirects]]
 from = "/a-vertical-vogue/index.html"
@@ -2108,7 +2112,7 @@ to = "/en/posts/2024-10-18-beyond-measure/"
 
 [[redirects]]
 from = "/posts/2026-06-22-ainfinitenot-an-ai-story/index.html"
-to = "/posts/2026-06-21-ainfinitenot-an-ai-story-old/"
+to = "/en/posts/2024-10-23-ainfinitenot-an-ai-story/"
 
 [[redirects]]
 from = "/blue-horizon/index.html"
