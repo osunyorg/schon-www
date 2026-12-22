@@ -52,8 +52,7 @@
             @include small
             color: inherit
 
-    &--grid,
-    &--large
+    &--grid
         hgroup
             @include inline-subtitle
 
@@ -75,19 +74,20 @@
 .posts__page
     .hero
         @include media-breakpoint-up(desktop)
-            &.hero--image-landscape
-                .content
-                    flex-direction: column
-                    .hero-text
-                        width: 100%
-                        h1
-                            max-width: columns(7)
-                    figure
-                        width: 100%
-                .hero-meta
-                    border-top: 1px solid var(--color-text)
-                    margin-top: space(7)
-                    padding-top: space(4)
+            .content
+                flex-direction: column
+                .hero-text
                     width: 100%
-                    .social-share
-                        margin-left: auto
+                figure
+                    width: 100%
+                    img
+                        width: 100%
+                        aspect-ratio: 1472/540
+                        object-fit: cover
+            .hero-meta
+                border-top: 1px solid var(--color-text)
+                margin-top: space(7)
+                padding-top: space(4)
+                width: 100%
+                .social-share
+                    margin-left: auto
