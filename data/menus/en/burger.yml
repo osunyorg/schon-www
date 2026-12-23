@@ -34,6 +34,15 @@ items:
     descendants_targets: []
     path: "/posts_categories/fashion/jewellery"
     file: content/en/posts_categories/fashion/jewellery/_index.html
+  - title: Stories
+    slug: stories
+    target: "/en/posts/fashion/stories/"
+    kind: category
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/posts_categories/fashion/stories"
+    file: content/en/posts_categories/fashion/stories/_index.html
   - title: Talent Interviews
     slug: talent-interviews
     target: "/en/posts/fashion/talent-interviews/"
@@ -46,6 +55,7 @@ items:
   descendants_targets:
   - "/en/posts/fashion/fashion-1/"
   - "/en/posts/fashion/jewellery/"
+  - "/en/posts/fashion/stories/"
   - "/en/posts/fashion/talent-interviews/"
   - "/en/posts/fashion/watches/"
   path: "/posts_categories/fashion"
