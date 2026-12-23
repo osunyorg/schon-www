@@ -1,9 +1,7 @@
 .posts_categories__term
     .children-categories
-        background: var(--color-text)
-        color: var(--color-background)
+        background: var(--color-background)
         margin: 0
-        padding: $spacing-1 0
         position: sticky
         top: 0
         transition: top $header-sticky-transition
@@ -11,6 +9,12 @@
         z-index: $zindex-header
         > ul
             @include container
+            border-bottom: 1px solid var(--color-border)
+            border-top: 1px solid var(--color-border)
+            margin-bottom: 0
+            margin-top: 0
+            padding: space(4) 0
+            margin-top: -1px
         html.has-menu-sticky.is-scrolling-up &
             top: var(--header-height)
         li
