@@ -18,3 +18,13 @@ header#document-header
             a, span
                 @include meta
                 text-transform: lowercase
+
+        // hide native i18n
+        .primary-i18n
+            display: none
+
+    // inline i18n
+    .primary-i18n--inline
+        ul
+            a
+                color: var(--color-text-alt)

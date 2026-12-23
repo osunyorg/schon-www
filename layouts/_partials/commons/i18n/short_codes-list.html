@@ -1,6 +1,7 @@
-{{ $translations := .AllTranslations }}
+{{ $translations := .context.AllTranslations }}
+{{ $position := .position }}
 
-<div class="footer-i18n--inline">
+<div class="{{- $position -}}-i18n--inline">
   <span>{{- site.Language.Name -}}</span>
   <ul>
     {{ range site.Home.AllTranslations }}

@@ -14,6 +14,22 @@ body
         [class*="-subtitle"]
             @include h5
 
+
+.footer-i18n--inline,
+.primary-i18n--inline
+    &, ul
+        @include meta
+        display: flex
+        gap: $spacing-1
+        li + li
+            margin-top: 0 !important
+        a
+            text-decoration: none
+        span
+            text-decoration: underline
+            text-underline-offset: 2px
+            text-decoration-thickness: 1px
+
 // .page__home
 //     .hero
 //         display: none

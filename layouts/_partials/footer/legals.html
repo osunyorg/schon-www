@@ -12,5 +12,8 @@
     "context" .
     "has_i18n" false
   ) }}
-  {{ partial "commons/i18n/short_codes-list.html" . }}
+  {{ partial "commons/i18n/short_codes-list.html" (dict
+    "context" .
+    "position" "footer"
+  ) }}
 {{ end }}
