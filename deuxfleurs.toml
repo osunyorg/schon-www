@@ -1187,6 +1187,10 @@ from = "/autoportrait-of-a-muse/index.html"
 to = "/en/posts/2024-07-05-autoportrait-of-a-muse/"
 
 [[redirects]]
+from = "/en/posts/2023-08-03-introducing-six-n-five-the-visionary-world-of-ezequiel-pini/index.html"
+to = "/en/posts/2026-12-24-introducing-six-n-five-the-visionary-world-of-ezequiel-pini/"
+
+[[redirects]]
 from = "/aeschne/index.html"
 to = "/en/posts/2023-05-22-aeschne/"
 
@@ -1240,7 +1244,7 @@ to = "/en/agenda/"
 
 [[redirects]]
 from = "/posts/2023-08-03-introducing-six-n-five-the-visionary-world-of-ezequiel-pini/index.html"
-to = "/en/posts/2023-08-03-introducing-six-n-five-the-visionary-world-of-ezequiel-pini/"
+to = "/en/posts/2026-12-24-introducing-six-n-five-the-visionary-world-of-ezequiel-pini/"
 
 [[redirects]]
 from = "/beauty-in-the-dark/index.html"
@@ -1580,7 +1584,7 @@ to = "/de/actualites/impact/nachhaltigkeit/"
 
 [[redirects]]
 from = "/introducing-six-n-five-the-visionary-world-of-ezequiel-pini/index.html"
-to = "/en/posts/2023-08-03-introducing-six-n-five-the-visionary-world-of-ezequiel-pini/"
+to = "/en/posts/2026-12-24-introducing-six-n-five-the-visionary-world-of-ezequiel-pini/"
 
 [[redirects]]
 from = "/posts/2023-04-17-chroma/index.html"
