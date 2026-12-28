@@ -1,14 +1,12 @@
 .posts_categories__term
     .children-categories
         background: var(--color-background)
-        margin: 0
         position: sticky
         top: 0
         transition: top $header-sticky-transition
-        width: 100%
         z-index: $zindex-header
         > ul
-            @include container
+            // TODO : @olivia check this commit : you include bug on large screen when adding new rules
             border-bottom: 1px solid var(--color-border)
             border-top: 1px solid var(--color-border)
             margin-bottom: 0
