@@ -86,10 +86,16 @@
 .posts__page
     .hero
         @include media-breakpoint-up(desktop)
+            --h1-size: #{pxToRem(72)}
+            --h1-line-height: 90%
             .content
                 flex-direction: column
                 .hero-text
                     width: 100%
+                    h1 span
+                        font: inherit
+                        font-weight: lighter
+                        margin-top: 0
                 figure
                     width: 100%
                     img
