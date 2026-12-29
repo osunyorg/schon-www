@@ -823,10 +823,6 @@ from = "/posts/2023-02-03-chocolate-story-its-a-chocolate/index.html"
 to = "/en/posts/2023-02-03-chocolate-story-its-a-chocolate/"
 
 [[redirects]]
-from = "/posts/2024-10-23-a-infinitenot-an-ai-story/index.html"
-to = "/en/posts/2024-10-23-a-infinitenot-an-ai-story/"
-
-[[redirects]]
 from = "/alessandra-ambrosio-captured-elegance/index.html"
 to = "/en/posts/2023-10-24-alessandra-ambrosio-captured-elegance/"
 
@@ -1061,10 +1057,6 @@ to = "/en/posts/2024-03-12-bipolar/"
 [[redirects]]
 from = "/posts/2023-05-01-unidentified-bubble/index.html"
 to = "/en/posts/2023-05-01-unidentified-bubble/"
-
-[[redirects]]
-from = "/a-infinitenot-an-ai-story/index.html"
-to = "/en/posts/2024-10-23-a-infinitenot-an-ai-story/"
 
 [[redirects]]
 from = "/unraveling-the-threads-of-success/index.html"
