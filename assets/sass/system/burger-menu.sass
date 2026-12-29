@@ -3,20 +3,19 @@ header#document-header
         .burger-menu
             --burger-menu-main-background: var(--color-text)
             --burger-menu-submenu-background: var(--color-background)
-            // display: flex !important // todo: remove
             &__button
                 margin-left: $spacing-5
                 min-width: pxToRem(100)
                 justify-content: end
                 span.button-title
-                    @extend %header-text-style
-                    text-transform: lowercase
+                    @include h6
                 span:last-child
                     width: pxToRem(18)
                     height: pxToRem(8)
                     border-top: 2px solid #000
                     border-bottom: 2px solid #000
                     margin-left: pxToRem(10)
+                    margin-top: pxToRem(2)
                     &::before
                         display: none
             &__main
