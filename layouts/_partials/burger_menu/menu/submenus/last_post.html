@@ -1,0 +1,16 @@
+{{ $category := site.GetPage .path }}
+{{ with $category }}
+  {{ range first 1 .Pages }}
+    <div class="burger-menu__post">
+      <article class="post" itemscope itemtype="http://schema.org/BlogPosting">
+        <a href="{{ .Permalink }}" >
+          <p>{{ .Title }}</p>
+        </a>
+        {{ partial "posts/partials/post/media.html" (dict
+          "image" .Params.image
+          "layout" "grid"
+        ) }}
+      </article>
+    </div>
+  {{ end }}
+{{ end }}

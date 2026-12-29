@@ -1,39 +1,55 @@
-header#document-header .primary-menu
-    .burger-menu
-        --burger-menu-main-background: var(--color-text)
-        --burger-menu-submenu-background: var(--color-background)
-        &__button
-            margin-left: $spacing-5
-            span.button-title
-                @extend %header-text-style
-                text-transform: lowercase
-            span:last-child
-                width: pxToRem(18)
-                height: pxToRem(8)
-                border-top: 2px solid #000
-                border-bottom: 2px solid #000
-                margin-left: pxToRem(10)
-                &::before
-                    display: none
-        &__main
-            color: var(--color-background)
-            > ul > li > a
-                text-decoration: none
-                font-size: pxToRem(55)
-                line-height: pxToRem(56)
-                letter-spacing: $body-letter-spacing
-                font-weight: 700
-                &::after
-                    content: '.'
-                &:not([aria-expanded="true"])
-                    opacity: 0.55
-                &[aria-expanded="true"]
-                    opacity: 1
-        &__submenu
-            > ul > li > a
-                text-decoration: none
-                font-size: pxToRem(40)
-                line-height: pxToRem(60)
-                letter-spacing: $body-letter-spacing
-                font-weight: 700
-                display: block
+header#document-header
+    .primary-menu
+        .burger-menu
+            --burger-menu-main-background: var(--color-text)
+            --burger-menu-submenu-background: var(--color-background)
+            display: flex !important // todo: remove
+            &__button
+                margin-left: $spacing-5
+                span.button-title
+                    @extend %header-text-style
+                    text-transform: lowercase
+                span:last-child
+                    width: pxToRem(18)
+                    height: pxToRem(8)
+                    border-top: 2px solid #000
+                    border-bottom: 2px solid #000
+                    margin-left: pxToRem(10)
+                    &::before
+                        display: none
+            &__main
+                color: var(--color-background)
+                > ul > li > a
+                    text-decoration: none
+                    font-size: pxToRem(55)
+                    line-height: pxToRem(56)
+                    letter-spacing: $body-letter-spacing
+                    font-weight: 700
+                    &::after
+                        content: '.'
+                    &:not([aria-expanded="true"])
+                        opacity: 0.55
+                    &[aria-expanded="true"]
+                        opacity: 1
+            &__submenu
+                display: block !important // todo: remove
+                .submenu__container
+                    display: flex
+                    justify-content: space-between
+                    ul
+                        > li > a
+                            text-decoration: none
+                            font-size: pxToRem(40)
+                            line-height: pxToRem(60)
+                            letter-spacing: $body-letter-spacing
+                            font-weight: 700
+                            display: block
+            &__post
+                width: columns(3)
+                .post
+                    a
+                        @include h6
+                        font-weight: bold
+                    .media
+                        img
+                            aspect-ratio: auto

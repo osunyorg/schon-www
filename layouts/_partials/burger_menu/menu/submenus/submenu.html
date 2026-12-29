@@ -1,0 +1,16 @@
+<div class="burger-menu__submenu submenu extendable" id="submenu-{{ .slug }}">
+  <div class="submenu__container">
+    <ul>
+      {{ range .children }}
+        <li>
+          <a href="{{ .target }}">
+            {{- .title -}}
+          </a>
+        </li>
+      {{ end }}
+    </ul>
+    {{ if eq .kind "category" }}
+      {{ partial "burger_menu/menu/submenus/last_post.html" . }}
+    {{ end }}
+  </div>
+</div>
