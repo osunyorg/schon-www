@@ -20,6 +20,10 @@
                 @include meta
                 text-decoration-color: transparent
                 text-transform: lowercase
+    @include media-breakpoint-up(desktop)
+        .hero
+            h1
+                --h1-size: #{pxToRem(200)}
 
 .posts__page
     .block
