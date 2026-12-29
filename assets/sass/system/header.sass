@@ -1,3 +1,9 @@
+%header-text-style
+    font-size: pxToRem(20)
+    font-weight: 800
+    letter-spacing: -0.6px
+    text-transform: lowercase
+
 header#document-header
     .primary-i18n--inline
         margin-left: auto
@@ -19,14 +25,7 @@ header#document-header
                     margin-left: auto
         li, .primary-i18n--inline
             a, span
-                font-size: pxToRem(20)
-                font-weight: 800
-                letter-spacing: -0.6px
-                text-transform: lowercase
-
-        // hide native i18n
-        .primary-i18n
-            display: none
+                @extend %header-text-style
 
     // inline i18n
     .primary-i18n--inline
