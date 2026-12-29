@@ -1,0 +1,34 @@
+
+.posts
+    article
+        .post-content
+            display: flex
+            flex-direction: column
+        .post-subtitle
+            color: inherit
+            font-weight: 100 !important
+        .post-categories
+            margin-top: 0
+            order: -2
+            a
+                font-weight: 400
+                text-transform: uppercase
+                text-decoration: none
+                &:hover
+                    text-decoration: underline
+        .post-categories a,
+        .post-meta,
+        .post-date
+            @include small
+            color: inherit
+
+    &--alternate,
+    &--grid
+        hgroup
+            @include inline-subtitle
+
+    &--grid
+        article
+            .post-title,
+            .post-subtitle
+                @include h5

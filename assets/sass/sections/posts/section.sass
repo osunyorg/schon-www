@@ -1,0 +1,16 @@
+.posts_categories__term,
+.posts__section
+    .document-content
+        display: flex
+        flex-direction: column
+        .children-categories
+            margin-top: 0
+            order: -1
+        .blocks
+            .block:first-child
+                margin-top: 0
+    .posts--grid
+        @include posts-with-border
+    &.full-width
+        .posts--grid
+            @include grid(4, desktop, $gap-x: 0)

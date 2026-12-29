@@ -28,11 +28,12 @@ params:
     index:
       layout: grid
     single:
-      summary:
-        position: content
       meta:
         options:
           taxonomies: false
+          updated_at: false
+      summary:
+        position: content
   home:
     head:
       title: site

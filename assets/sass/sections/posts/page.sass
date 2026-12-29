@@ -1,0 +1,33 @@
+.posts__page
+    .hero
+        @include media-breakpoint-up(desktop)
+            --h1-size: #{pxToRem(72)}
+            --h1-line-height: 90%
+            .content
+                flex-direction: column
+                .hero-text
+                    width: 100%
+                    h1 span
+                        font: inherit
+                        font-weight: lighter
+                        margin-top: 0
+                figure
+                    width: 100%
+                    img
+                        width: 100%
+                        // aspect-ratio: 1472/540
+                        // object-fit: cover
+            .hero-meta
+                border-top: 1px solid var(--color-text)
+                margin-top: space(7)
+                padding-top: space(4)
+                width: 100%
+                .authors
+                    a
+                        color: currentColor
+                        &:not(:hover)
+                            text-decoration-color: color-mix(in srgb, currentColor 30%, transparent)
+                        &:hover
+                            text-decoration-color: currentColor
+                .social-share
+                    margin-left: auto
