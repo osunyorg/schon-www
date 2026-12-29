@@ -1,5 +1,5 @@
 header#document-header
-    .nav-search
+    .primary-i18n--inline
         margin-left: auto
     .logo
         position: absolute
@@ -9,12 +9,15 @@ header#document-header
             flex: 1
             justify-content: center
             > .nav-level-1
-                &::before
+                &::before, &::after
                     content: ''
                     display: block
                     width: 1px
+                &::before
                     margin-right: auto
-        li
+                &::after
+                    margin-left: auto
+        li, .primary-i18n--inline
             a, span
                 font-size: pxToRem(20)
                 font-weight: 800

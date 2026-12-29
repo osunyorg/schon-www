@@ -9,11 +9,12 @@ params:
     position: hero
   search:
     active: true
-    i18n:
-      positions:
-        - primary
-        # - upper-menu
-        # - footer
+    positions:
+      - burger
+
+  i18n:
+    positions:
+      - primary
   logo:
     footer: "/assets/images/logo-footer.svg"
   default:
