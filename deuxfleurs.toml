@@ -159,6 +159,10 @@ from = "/posts/2024-07-05-autoportrait-of-a-muse/index.html"
 to = "/en/posts/2024-07-05-autoportrait-of-a-muse/"
 
 [[redirects]]
+from = "/en/posts/2023-08-03-alba-de-la-fuente-trailblazing-architect/index.html"
+to = "/en/posts/2023-06-22-alba-de-la-fuente-trailblazing-architect/"
+
+[[redirects]]
 from = "/en/posts/2026-12-14-sunset-serenade/index.html"
 to = "/en/posts/2024-04-17-sunset-serenade/"
 
@@ -924,7 +928,7 @@ to = "/en/posts/2024-08-27-house-of-orsini/"
 
 [[redirects]]
 from = "/alba-de-la-fuente-trailblazing-architect/index.html"
-to = "/en/posts/2023-08-03-alba-de-la-fuente-trailblazing-architect/"
+to = "/en/posts/2023-06-22-alba-de-la-fuente-trailblazing-architect/"
 
 [[redirects]]
 from = "/posts/2024-10-19-jon-kortajarena-infinite-charisma/index.html"
@@ -984,7 +988,7 @@ to = "/en/posts/2024-02-13-shades-of-women/"
 
 [[redirects]]
 from = "/posts/2023-08-03-alba-de-la-fuente-trailblazing-architect/index.html"
-to = "/en/posts/2023-08-03-alba-de-la-fuente-trailblazing-architect/"
+to = "/en/posts/2023-06-22-alba-de-la-fuente-trailblazing-architect/"
 
 [[redirects]]
 from = "/posts/2024-09-13-fashion-backstage/index.html"
