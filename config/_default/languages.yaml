@@ -27,7 +27,7 @@ de:
     volume: volumes
 en:
   title: >-
-    Schön! Magazine
+    Schön! Switzerland
   contentDir: content/en
   locale: en
   label: English
@@ -40,6 +40,11 @@ en:
             schonswitzerlandmag
           value: >-
             https://instagram.com/schonswitzerlandmag
+        linkedin:
+          label: >-
+            96663070
+          value: >-
+            https://www.linkedin.com/company/96663070/
 
   taxonomies:
     administrator: administrators
