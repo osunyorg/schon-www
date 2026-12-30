@@ -66,6 +66,15 @@ items:
   kind: category
   new_tab: false
   children:
+  - title: skincare
+    slug: skincare
+    target: "/en/posts/beauty/skincare/"
+    kind: category
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/posts_categories/beauty/skincare"
+    file: content/en/posts_categories/beauty/skincare/_index.html
   - title: make-up
     slug: make-up
     target: "/en/posts/beauty/make-up/"
@@ -77,6 +86,7 @@ items:
     file: content/en/posts_categories/beauty/make-up/_index.html
   descendants_targets:
   - "/en/posts/beauty/make-up/"
+  - "/en/posts/beauty/skincare/"
   path: "/posts_categories/beauty"
   file: content/en/posts_categories/beauty/_index.html
 - title: Unique Travel
@@ -84,8 +94,18 @@ items:
   target: "/en/posts/unique-travel/"
   kind: category
   new_tab: false
-  children: []
-  descendants_targets: []
+  children:
+  - title: switzerland
+    slug: switzerland
+    target: "/en/posts/unique-travel/switzerland/"
+    kind: category
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/posts_categories/unique-travel/switzerland"
+    file: content/en/posts_categories/unique-travel/switzerland/_index.html
+  descendants_targets:
+  - "/en/posts/unique-travel/switzerland/"
   path: "/posts_categories/unique-travel"
   file: content/en/posts_categories/unique-travel/_index.html
 - title: Culture
