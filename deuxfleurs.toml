@@ -651,6 +651,10 @@ from = "/en/posts/2026-12-24-introducing-six-n-five-the-visionary-world-of-ezequ
 to = "/en/posts/2023-08-03-introducing-six-n-five-the-visionary-world-of-ezequiel-pini/"
 
 [[redirects]]
+from = "/en/posts/2024-04-19-baba-golden-woman/index.html"
+to = "/en/posts/2024-04-19-zolotaya-baba/"
+
+[[redirects]]
 from = "/de/actualites/watches/index.html"
 to = "/de/actualites/fashion/watches/"
 
@@ -1212,7 +1216,7 @@ to = "/en/posts/2024-04-13-the-carlton-chameleon/"
 
 [[redirects]]
 from = "/%d0%b7o%d0%bbo%d1%82a%d1%8f-%d0%b1a%d0%b1azolotaya-baba-golden-woman/index.html"
-to = "/en/posts/2024-04-19-baba-golden-woman/"
+to = "/en/posts/2024-04-19-zolotaya-baba/"
 
 [[redirects]]
 from = "/flow/index.html"
@@ -1876,7 +1880,7 @@ to = "/en/posts/2024-10-25-maye-musk-bold-blue/"
 
 [[redirects]]
 from = "/posts/2024-04-19-baba-golden-woman/index.html"
-to = "/en/posts/2024-04-19-baba-golden-woman/"
+to = "/en/posts/2024-04-19-zolotaya-baba/"
 
 [[redirects]]
 from = "/posts/2023-05-17-the-world-is-a-skirt-i-want-to-lift-up/index.html"
