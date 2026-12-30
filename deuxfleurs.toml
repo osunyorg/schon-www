@@ -511,10 +511,6 @@ from = "/closer/index.html"
 to = "/en/posts/2024-02-29-closer/"
 
 [[redirects]]
-from = "/posts/2023-02-18-meta-buzz-open-24-7/index.html"
-to = "/en/posts/2023-02-18-meta-buzz-open-24-7/"
-
-[[redirects]]
 from = "/posts/2025-02-23-nocte-statuae/index.html"
 to = "/en/posts/2025-02-23-nocte-statuae/"
 
@@ -867,10 +863,6 @@ from = "/surreal/index.html"
 to = "/en/posts/2024-07-30-surreal/"
 
 [[redirects]]
-from = "/dressx-metafashions-avatar/index.html"
-to = "/en/posts/2023-02-16-dressx-metafashions-avatar/"
-
-[[redirects]]
 from = "/posts/2024-02-15-wes-world/index.html"
 to = "/en/posts/2024-02-15-wes-world/"
 
@@ -1145,10 +1137,6 @@ to = "/en/posts/2023-05-26-90s-kids/"
 [[redirects]]
 from = "/posts/2024-08-17-dark-fantasy/index.html"
 to = "/en/posts/2024-08-17-dark-fantasy/"
-
-[[redirects]]
-from = "/posts/2023-02-09-oramavr-medical-vr-training/index.html"
-to = "/en/posts/2023-02-09-oramavr-medical-vr-training/"
 
 [[redirects]]
 from = "/en/posts/spotlight/index.html"
@@ -1703,10 +1691,6 @@ from = "/moths-to-a-flame/index.html"
 to = "/en/posts/2024-09-13-moths-to-a-flame/"
 
 [[redirects]]
-from = "/oramavr-medical-vr-training/index.html"
-to = "/en/posts/2023-02-09-oramavr-medical-vr-training/"
-
-[[redirects]]
 from = "/posts/2023-08-18-claudia-rafael-painting-with-code/index.html"
 to = "/en/posts/2023-08-18-claudia-rafael-painting-with-code/"
 
@@ -1849,10 +1833,6 @@ to = "/en/team/laura-knoops/"
 [[redirects]]
 from = "/posts/2024-02-29-closer/index.html"
 to = "/en/posts/2024-02-29-closer/"
-
-[[redirects]]
-from = "/meta-buzz-open-24-7/index.html"
-to = "/en/posts/2023-02-18-meta-buzz-open-24-7/"
 
 [[redirects]]
 from = "/posts/2024-10-22-reflected-illusions/index.html"
@@ -2025,10 +2005,6 @@ to = "/en/posts/2023-04-25-life-in-dreamscape/"
 [[redirects]]
 from = "/reviving-60s/index.html"
 to = "/en/posts/2024-06-12-reviving-60s/"
-
-[[redirects]]
-from = "/posts/2023-02-16-dressx-metafashions-avatar/index.html"
-to = "/en/posts/2023-02-16-dressx-metafashions-avatar/"
 
 [[redirects]]
 from = "/en/posts/impact/social-and-environmental/index.html"
