@@ -644,7 +644,7 @@ to = "/en/posts/2023-02-18-house-of-coco-interview-with-coco-rocha/"
 
 [[redirects]]
 from = "/posts/2024-02-18-a-visual-embodiment-of-the-muse-juliana-nalu/index.html"
-to = "/en/posts/2024-02-18-a-visual-embodiment-of-the-muse-juliana-nalu/"
+to = "/en/posts/2024-02-18-juliana-nalu/"
 
 [[redirects]]
 from = "/en/posts/2026-12-24-introducing-six-n-five-the-visionary-world-of-ezequiel-pini/index.html"
@@ -732,7 +732,7 @@ to = "/en/posts/2023-07-31-shapeless/"
 
 [[redirects]]
 from = "/elle-macpherson-the-power-of-intuitive-living/index.html"
-to = "/en/posts/2024-01-09-elle-macpherson-the-power-of-intuitive-living/"
+to = "/en/posts/2024-01-05-welleco-dr-simone-laubscher/"
 
 [[redirects]]
 from = "/de/actualites/fashion-1/index.html"
@@ -951,6 +951,10 @@ from = "/posts/2024-03-27-ode-to-self/index.html"
 to = "/en/posts/2024-03-27-ode-to-self/"
 
 [[redirects]]
+from = "/en/posts/2024-01-09-elle-macpherson-the-power-of-intuitive-living/index.html"
+to = "/en/posts/2024-01-05-welleco-dr-simone-laubscher/"
+
+[[redirects]]
 from = "/midnight-cowboy/index.html"
 to = "/en/posts/2023-07-18-midnight-cowboy/"
 
@@ -1005,6 +1009,10 @@ to = "/en/files/"
 [[redirects]]
 from = "/color-ecstasy/index.html"
 to = "/en/posts/2023-04-13-color-ecstasy/"
+
+[[redirects]]
+from = "/en/posts/2024-02-18-a-visual-embodiment-of-the-muse-juliana-nalu/index.html"
+to = "/en/posts/2024-02-18-juliana-nalu/"
 
 [[redirects]]
 from = "/posts/2025-02-21-maksim/index.html"
@@ -1272,7 +1280,7 @@ to = "/en/posts/2024-10-18-delta/"
 
 [[redirects]]
 from = "/a-visual-embodiment-of-the-muse-juliana-nalu/index.html"
-to = "/en/posts/2024-02-18-a-visual-embodiment-of-the-muse-juliana-nalu/"
+to = "/en/posts/2024-02-18-juliana-nalu/"
 
 [[redirects]]
 from = "/clear-vision/index.html"
@@ -1536,7 +1544,7 @@ to = "/en/posts/2024-10-22-inner-bloom/"
 
 [[redirects]]
 from = "/posts/2024-01-09-elle-macpherson-the-power-of-intuitive-living/index.html"
-to = "/en/posts/2024-01-09-elle-macpherson-the-power-of-intuitive-living/"
+to = "/en/posts/2024-01-05-welleco-dr-simone-laubscher/"
 
 [[redirects]]
 from = "/unidentified-bubble/index.html"
