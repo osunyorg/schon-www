@@ -419,6 +419,10 @@ from = "/backstage-ballet/index.html"
 to = "/en/posts/2024-07-31-backstage-ballet/"
 
 [[redirects]]
+from = "/fr/actualites/2026-12-13-luma-arles-1/index.html"
+to = "/fr/actualites/2026-12-13-luma-arles/"
+
+[[redirects]]
 from = "/posts/2023-02-18-meta-get-ready-what-is-web3/index.html"
 to = "/en/posts/2023-02-18-meta-get-ready-what-is-web3/"
 
@@ -428,7 +432,7 @@ to = "/en/posts/2023-11-18-generative-fill/"
 
 [[redirects]]
 from = "/en/posts/2026-12-14-luma-arles-1/index.html"
-to = "/en/posts/2026-12-13-luma-arles-1/"
+to = "/en/posts/2026-12-13-luma-arles/"
 
 [[redirects]]
 from = "/freeze-frame/index.html"
@@ -873,6 +877,10 @@ to = "/en/posts/2024-02-15-wes-world/"
 [[redirects]]
 from = "/sphere/index.html"
 to = "/en/posts/2023-12-14-sphere/"
+
+[[redirects]]
+from = "/en/posts/2026-12-13-luma-arles-1/index.html"
+to = "/en/posts/2026-12-13-luma-arles/"
 
 [[redirects]]
 from = "/the-rythmic-world-of-ape-drums/index.html"
@@ -1419,6 +1427,10 @@ from = "/posts/2024-07-12-ex-umano/index.html"
 to = "/en/posts/2024-07-12-ex-umano/"
 
 [[redirects]]
+from = "/it/actualites/2026-12-13-luma-arles-1/index.html"
+to = "/it/actualites/2026-12-13-luma-arles/"
+
+[[redirects]]
 from = "/posts/2023-07-18-midnight-cowboy/index.html"
 to = "/en/posts/2023-07-18-midnight-cowboy/"
 
@@ -1469,6 +1481,10 @@ to = "/en/posts/beauty/"
 [[redirects]]
 from = "/wet/index.html"
 to = "/en/posts/2023-12-23-wet/"
+
+[[redirects]]
+from = "/de/actualites/2026-12-13-luma-arles-1/index.html"
+to = "/de/actualites/2026-12-13-luma-arles/"
 
 [[redirects]]
 from = "/menu-a-la-carte/index.html"
