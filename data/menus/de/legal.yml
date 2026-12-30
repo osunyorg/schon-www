@@ -1,8 +1,8 @@
 ---
 title: Legal
 items:
-- title: Mentions légales
-  slug: mentions-legales
+- title: impressum
+  slug: impressum
   target: "/de/mentions-legales/"
   kind: page
   new_tab: false
