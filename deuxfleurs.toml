@@ -452,11 +452,15 @@ to = "/en/posts/2024-02-15-the-creator/"
 
 [[redirects]]
 from = "/posts/2023-12-19-overture/index.html"
-to = "/en/posts/2023-12-19-overture/"
+to = "/en/posts/2023-12-19-overture-synchrodogs/"
 
 [[redirects]]
 from = "/90s-kids/index.html"
 to = "/en/posts/2023-05-26-90s-kids/"
+
+[[redirects]]
+from = "/en/posts/2023-12-19-overture/index.html"
+to = "/en/posts/2023-12-19-overture-synchrodogs/"
 
 [[redirects]]
 from = "/posts/2023-04-26-opacity/index.html"
@@ -964,7 +968,7 @@ to = "/en/posts/2024-09-12-beauty-building/"
 
 [[redirects]]
 from = "/overture/index.html"
-to = "/en/posts/2023-12-19-overture/"
+to = "/en/posts/2023-12-19-overture-synchrodogs/"
 
 [[redirects]]
 from = "/posts/2023-02-17-castell-son-claret/index.html"
