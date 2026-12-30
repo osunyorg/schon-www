@@ -1440,7 +1440,7 @@ to = "/en/posts/2024-02-12-fierce-elegance/"
 
 [[redirects]]
 from = "/decentralized-autonomous-organization-in-the-digital-realm-what-is-a-dao/index.html"
-to = "/en/posts/2023-11-21-decentralized-autonomous-organization-in-the-digital-realm-what-is-a-dao/"
+to = "/en/posts/2023-11-21-what-is-a-dao/"
 
 [[redirects]]
 from = "/new-wave/index.html"
@@ -2024,7 +2024,7 @@ to = "/it/actualites/impact/sostenibilita/"
 
 [[redirects]]
 from = "/posts/2023-11-21-decentralized-autonomous-organization-in-the-digital-realm-what-is-a-dao/index.html"
-to = "/en/posts/2023-11-21-decentralized-autonomous-organization-in-the-digital-realm-what-is-a-dao/"
+to = "/en/posts/2023-11-21-what-is-a-dao/"
 
 [[redirects]]
 from = "/posts/2023-07-13-summer-love-story/index.html"
@@ -2049,6 +2049,10 @@ to = "/en/posts/2024-10-23-ainfinitenot-an-ai-story/"
 [[redirects]]
 from = "/a-vertical-vogue/index.html"
 to = "/en/posts/2024-04-23-a-vertical-vogue/"
+
+[[redirects]]
+from = "/en/posts/2023-11-21-decentralized-autonomous-organization-in-the-digital-realm-what-is-a-dao/index.html"
+to = "/en/posts/2023-11-21-what-is-a-dao/"
 
 [[redirects]]
 from = "/refik-anadol/index.html"
