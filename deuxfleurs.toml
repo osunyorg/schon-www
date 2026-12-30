@@ -535,6 +535,10 @@ from = "/to-become/index.html"
 to = "/en/posts/2023-05-19-to-become/"
 
 [[redirects]]
+from = "/en/posts/2023-06-26-raphael-mazzucco-the-canadian-visionary-behind-the-lens/index.html"
+to = "/en/posts/2023-06-26-raphael-mazzucco-the-canadian-visionary/"
+
+[[redirects]]
 from = "/beyond-tennis-federers-off-the-court-legacy/index.html"
 to = "/en/posts/2023-02-09-beyond-tennis-federers-off-the-court-legacy/"
 
@@ -577,10 +581,6 @@ to = "/en/posts/2023-06-28-steven-kruegers-unique-path/"
 [[redirects]]
 from = "/trichromatic/index.html"
 to = "/en/posts/2023-04-17-trichromatic/"
-
-[[redirects]]
-from = "/luminous/index.html"
-to = "/en/posts/2024-07-15-luminous/"
 
 [[redirects]]
 from = "/it/actualites/svizzera/index.html"
@@ -975,6 +975,10 @@ from = "/am/index.html"
 to = "/en/posts/2024-05-27-am/"
 
 [[redirects]]
+from = "/en/posts/2026-12-30-aurora/index.html"
+to = "/en/posts/2026-04-10-aurora/"
+
+[[redirects]]
 from = "/en/posts/fab-collab/index.html"
 to = "/en/posts/type/fab-collab/"
 
@@ -1119,10 +1123,6 @@ from = "/a-brazilian-tale/index.html"
 to = "/en/posts/2023-04-12-a-brazilian-tale/"
 
 [[redirects]]
-from = "/posts/2024-07-15-luminous/index.html"
-to = "/en/posts/2024-07-15-luminous/"
-
-[[redirects]]
 from = "/posts/2023-07-05-the-beginning-and-the-end/index.html"
 to = "/en/posts/2023-07-05-the-beginning-and-the-end/"
 
@@ -1239,6 +1239,10 @@ from = "/posts/2023-08-03-introducing-six-n-five-the-visionary-world-of-ezequiel
 to = "/en/posts/2023-08-03-introducing-six-n-five-the-visionary-world-of-ezequiel-pini/"
 
 [[redirects]]
+from = "/de/actualites/2026-12-30-aurora/index.html"
+to = "/de/actualites/2026-04-10-aurora/"
+
+[[redirects]]
 from = "/beauty-in-the-dark/index.html"
 to = "/en/posts/2024-04-11-beauty-in-the-dark/"
 
@@ -1341,6 +1345,10 @@ to = "/en/posts/2023-12-23-wet/"
 [[redirects]]
 from = "/posts/2023-05-19-to-become/index.html"
 to = "/en/posts/2023-05-19-to-become/"
+
+[[redirects]]
+from = "/it/actualites/2026-12-30-aurora/index.html"
+to = "/it/actualites/2026-04-10-aurora/"
 
 [[redirects]]
 from = "/en/posts/unique-travel/hotels/index.html"
@@ -1448,7 +1456,7 @@ to = "/en/posts/2024-04-23-a-vertical-vogue/"
 
 [[redirects]]
 from = "/posts/2023-06-26-raphael-mazzucco-the-canadian-visionary-behind-the-lens/index.html"
-to = "/en/posts/2023-06-26-raphael-mazzucco-the-canadian-visionary-behind-the-lens/"
+to = "/en/posts/2023-06-26-raphael-mazzucco-the-canadian-visionary/"
 
 [[redirects]]
 from = "/dr-martha-boeckenfeld-a-visionary-looks-to-the-future/index.html"
@@ -1608,7 +1616,7 @@ to = "/en/posts/2023-12-13-the-rose/"
 
 [[redirects]]
 from = "/raphael-mazzucco-the-canadian-visionary-behind-the-lens/index.html"
-to = "/en/posts/2023-06-26-raphael-mazzucco-the-canadian-visionary-behind-the-lens/"
+to = "/en/posts/2023-06-26-raphael-mazzucco-the-canadian-visionary/"
 
 [[redirects]]
 from = "/colin-phelan/index.html"
