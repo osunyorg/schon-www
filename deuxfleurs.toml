@@ -191,10 +191,6 @@ from = "/posts/2023-12-14-merry-widows/index.html"
 to = "/en/posts/2023-12-14-merry-widows/"
 
 [[redirects]]
-from = "/posts/2024-08-16-dimension/index.html"
-to = "/en/posts/2024-08-16-dimension/"
-
-[[redirects]]
 from = "/posts/2024-10-17-infinity/index.html"
 to = "/en/posts/2024-10-17-infinity/"
 
@@ -301,10 +297,6 @@ to = "/en/posts/2025-04-09-eden-golan/"
 [[redirects]]
 from = "/la-nuit/index.html"
 to = "/en/posts/2023-11-03-la-nuit/"
-
-[[redirects]]
-from = "/posts/2024-11-01-transhumance/index.html"
-to = "/en/posts/2024-11-01-transhumance/"
 
 [[redirects]]
 from = "/posts/2023-02-18-a-rising-star-interview-with-thomas-doherty/index.html"
@@ -665,10 +657,6 @@ to = "/de/actualites/fashion/watches/"
 [[redirects]]
 from = "/thomas-anthony-olajide/index.html"
 to = "/en/posts/2023-05-05-thomas-anthony-olajide/"
-
-[[redirects]]
-from = "/dimension/index.html"
-to = "/en/posts/2024-08-16-dimension/"
 
 [[redirects]]
 from = "/posts/2023-11-21-refik-anadol/index.html"
@@ -1163,10 +1151,6 @@ from = "/posts/2023-05-26-90s-kids/index.html"
 to = "/en/posts/2023-05-26-90s-kids/"
 
 [[redirects]]
-from = "/posts/2024-08-17-dark-fantasy/index.html"
-to = "/en/posts/2024-08-17-dark-fantasy/"
-
-[[redirects]]
 from = "/en/posts/spotlight/index.html"
 to = "/en/posts/type/spotlight/"
 
@@ -1221,10 +1205,6 @@ to = "/en/posts/2023-05-22-aeschne/"
 [[redirects]]
 from = "/de/actualites/schweiz/index.html"
 to = "/de/actualites/unique-travel/schweiz/"
-
-[[redirects]]
-from = "/davide-corona/index.html"
-to = "/en/posts/2024-10-30-davide-corona/"
 
 [[redirects]]
 from = "/the-carlton-chameleon/index.html"
@@ -1363,10 +1343,6 @@ from = "/sunset-serenade/index.html"
 to = "/en/posts/2024-04-17-sunset-serenade/"
 
 [[redirects]]
-from = "/transhumance/index.html"
-to = "/en/posts/2024-11-01-transhumance/"
-
-[[redirects]]
 from = "/posts/2023-12-23-the-light-beyond-the-moon/index.html"
 to = "/en/posts/2023-12-23-the-light-beyond-the-moon/"
 
@@ -1405,10 +1381,6 @@ to = "/fr/actualites/fashion/watches/"
 [[redirects]]
 from = "/dark-lights/index.html"
 to = "/en/posts/2024-10-25-dark-lights/"
-
-[[redirects]]
-from = "/posts/2024-08-17-im-persephone/index.html"
-to = "/en/posts/2024-08-17-im-persephone/"
 
 [[redirects]]
 from = "/triplique/index.html"
@@ -1655,10 +1627,6 @@ from = "/jon-kortajarena-infinite-charisma/index.html"
 to = "/en/posts/2024-10-19-jon-kortajarena-infinite-charisma/"
 
 [[redirects]]
-from = "/posts/2024-10-30-davide-corona/index.html"
-to = "/en/posts/2024-10-30-davide-corona/"
-
-[[redirects]]
 from = "/the-rose/index.html"
 to = "/en/posts/2023-12-13-the-rose/"
 
@@ -1861,10 +1829,6 @@ to = "/en/posts/2024-06-07-not-just-a-token-entrepreneur/"
 [[redirects]]
 from = "/posts/2023-04-16-brighton-by-the-sea/index.html"
 to = "/en/posts/2023-04-16-brighton-by-the-sea/"
-
-[[redirects]]
-from = "/im-persephone/index.html"
-to = "/en/posts/2024-08-17-im-persephone/"
 
 [[redirects]]
 from = "/de/actualites/talent-interviews/index.html"
@@ -2121,10 +2085,6 @@ to = "/en/posts/2023-11-21-refik-anadol/"
 [[redirects]]
 from = "/nailzzz/index.html"
 to = "/en/posts/2023-02-16-nailzzz/"
-
-[[redirects]]
-from = "/dark-fantasy/index.html"
-to = "/en/posts/2024-08-17-dark-fantasy/"
 
 [[redirects]]
 from = "/it/actualites/talent-interviews/index.html"
