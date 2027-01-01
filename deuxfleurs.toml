@@ -987,6 +987,10 @@ from = "/fr/actualites/2023-08-30-maison-la-prairie-zurich/index.html"
 to = "/fr/actualites/2023-09-14-maison-la-prairie-zurich/"
 
 [[redirects]]
+from = "/it/actualites/2026-04-12-deep-sleep-the-foundation-of-restorative-processes/index.html"
+to = "/it/actualites/2026-06-12-deep-sleep-the-foundation-of-restorative-processes/"
+
+[[redirects]]
 from = "/fr/actualites/2024-06-09-a-renaissance-story/index.html"
 to = "/fr/actualites/2024-08-24-a-renaissance-story/"
 
@@ -4879,6 +4883,10 @@ from = "/it/actualites/2024-06-15-neo-modern-breath/index.html"
 to = "/it/actualites/2024-06-17-neo-modern-breath/"
 
 [[redirects]]
+from = "/fr/actualites/2026-04-12-deep-sleep-the-foundation-of-restorative-processes/index.html"
+to = "/fr/actualites/2026-06-12-deep-sleep-the-foundation-of-restorative-processes/"
+
+[[redirects]]
 from = "/de/actualites/2024-01-05-innhub-la-punt/index.html"
 to = "/de/actualites/2024-01-26-innhub-la-punt/"
 
@@ -4945,6 +4953,10 @@ to = "/fr/actualites/2023-12-05-petra-gut-contemporary/"
 [[redirects]]
 from = "/posts/2023-10-24-alessandra-ambrosio-captured-elegance/index.html"
 to = "/en/posts/2023-10-24-alessandra-ambrosio-captured-elegance/"
+
+[[redirects]]
+from = "/en/posts/2026-04-12-deep-sleep-the-foundation-of-restorative-processes/index.html"
+to = "/en/posts/2026-06-12-deep-sleep-the-foundation-of-restorative-processes/"
 
 [[redirects]]
 from = "/en/posts/2026-12-19-wonder-woman/index.html"
@@ -5049,6 +5061,10 @@ to = "/fr/actualites/2024-03-26-mumain-museum-maya-indonesia/"
 [[redirects]]
 from = "/de/actualites/2024-06-09-anouk-and-zoe-beach-volleyball/index.html"
 to = "/de/actualites/2024-08-16-anouk-and-zoe-beach-volleyball/"
+
+[[redirects]]
+from = "/de/actualites/2026-04-12-deep-sleep-the-foundation-of-restorative-processes/index.html"
+to = "/de/actualites/2026-06-12-deep-sleep-the-foundation-of-restorative-processes/"
 
 [[redirects]]
 from = "/en/posts/2023-11-18-gliding-shadows/index.html"
