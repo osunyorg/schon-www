@@ -46,8 +46,8 @@ items:
   descendants_targets: []
   path: "/pages/contact"
   file: content/de/pages/contact/_index.html
-- title: werben bei uns
-  slug: werben-bei-uns
+- title: Werbung
+  slug: werbung
   target: "/de/advertise-with-us/"
   kind: page
   new_tab: false
