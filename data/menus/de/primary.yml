@@ -1,6 +1,15 @@
 ---
 title: Main menu
 items:
+- title: über uns
+  slug: uber-uns
+  target: "/de/about/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/about"
+  file: content/de/pages/about/_index.html
 - title: Actualités
   slug: actualites
   target: "/de/actualites/"
@@ -19,6 +28,33 @@ items:
   descendants_targets: []
   path: "/persons"
   file: content/de/persons/_index.html
+- title: Team + Beiräte
+  slug: team-beirate
+  target: "/de/team-and-boards/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/team-and-boards"
+  file: content/de/pages/team-and-boards/_index.html
+- title: Kontakt
+  slug: kontakt
+  target: "/de/contact/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/contact"
+  file: content/de/pages/contact/_index.html
+- title: werben bei uns
+  slug: werben-bei-uns
+  target: "/de/advertise-with-us/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/advertise-with-us"
+  file: content/de/pages/advertise-with-us/_index.html
 - title: Organisations
   slug: organisations
   target: "/de/organisations/"
